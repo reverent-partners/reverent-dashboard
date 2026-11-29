@@ -2441,7 +2441,7 @@ function renderValuationCard(cardId, weekDate, headline, title, data) {
     ? `<span class="valuation-saved-badge" title="${escapeHtml(saved.savedAt)} 저장">📌 저장됨</span>`
     : '';
   return `
-    <div class="valuation-card" id="${cardId}" data-week="${escapeHtml(weekDate)}" data-headline="${escapeHtml(headline)}"${salesHead ? ' data-head-mult="sales"' : ''}${/신주|유상증자|primary/i.test(dealType) ? ' data-primary="1"' : ''}>
+    <div class="valuation-card" id="${cardId}" data-week="${escapeHtml(weekDate)}" data-headline="${escapeHtml(headline)}"${salesHead ? ' data-head-mult="sales"' : ''}${/신주|유상증자|primary/i.test(dealType) ? ' data-primary="1"' : ''}${(() => { const m = String(dealType || '').match(/신주\s*(?:약\s*)?([\d,.]+)\s*억/); return m ? ` data-primary-amt="${m[1].replace(/,/g, '')}"` : ''; })()}>
       <div class="valuation-head">
         <span class="valuation-title">💹 ${escapeHtml(titleStr)}</span>
         ${dealType ? `<span class="valuation-dealtype">${escapeHtml(dealType)}</span>` : ''}
@@ -2805,7 +2805,13 @@ window.computeValuation = function (cardId) {
   // 신주(유상증자) 거래: Deal Value가 회사로 들어가므로 Equity(=Deal/Stake)는 포스트머니.
   // EV는 유입 현금만큼 순차입을 줄여 계산하고, PBR은 pre/post를 같은 기준끼리 나눈다.
   const isPrimary = card.dataset.primary === '1' && dealValue !== null;
-  const netDebtAdj = (isPrimary && netDebt !== null) ? netDebt - dealValue : netDebt;
+  // 구주+신주 혼합 거래(예: "구주 3,200억 + 신주 약 700억")는 Deal Type에 적힌 신주 금액만
+  // 회사로 유입된 현금으로 본다. 금액이 없으면 Deal Value 전액을 신주로 간주(기존 동작).
+  const primaryAmtAttr = parseFloat(card.dataset.primaryAmt);
+  const primaryAmt = isPrimary
+    ? (isFinite(primaryAmtAttr) && primaryAmtAttr > 0 ? Math.min(primaryAmtAttr, dealValue) : dealValue)
+    : 0;
+  const netDebtAdj = (isPrimary && netDebt !== null) ? netDebt - primaryAmt : netDebt;
 
   const ev = (equity !== null && netDebtAdj !== null) ? equity + netDebtAdj
            : (equity !== null ? equity : null);
@@ -2819,8 +2825,8 @@ window.computeValuation = function (cardId) {
   let pbr        = (equity !== null && bookEquity && bookEquity !== 0) ? equity / bookEquity : null;
   let pbrText    = null;
   if (isPrimary && equity !== null && bookEquity) {
-    const prePbr  = (equity - dealValue) / bookEquity;          // 증자 전 지분가치 ÷ 증자 전 순자산
-    const postPbr = equity / (bookEquity + dealValue);          // 증자 후 지분가치 ÷ 증자 후 순자산
+    const prePbr  = (equity - primaryAmt) / bookEquity;          // 증자 전 지분가치 ÷ 증자 전 순자산
+    const postPbr = equity / (bookEquity + primaryAmt);          // 증자 후 지분가치 ÷ 증자 후 순자산
     pbr = postPbr;
     pbrText = `${fmtMultiple(prePbr)} pre / ${fmtMultiple(postPbr)} post`;
   }
@@ -2865,7 +2871,7 @@ window.computeValuation = function (cardId) {
   setOut('PBR_sum',        pbrText || fmtMultiple(pbr));
   if (isPrimary) {
     // 순자산 칸도 증자 후 기준으로 맞추고, 히어로 칩 라벨에 post 표기
-    setOut('BookEquity_sum', bookEquity !== null ? `${fmtVal(bookEquity + dealValue)} 억원 (post)` : '—');
+    setOut('BookEquity_sum', bookEquity !== null ? `${fmtVal(bookEquity + primaryAmt)} 억원 (post)` : '—');
     const lbl = card.querySelector('.val-hero-pbr .val-hero-label');
     if (lbl) lbl.textContent = 'PBR (post)';
   }
