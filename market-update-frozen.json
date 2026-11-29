@@ -1,6 +1,6 @@
-﻿{
-    "updated":  "2026-11-26T01:21:25Z",
-    "updatedKr":  "2026-11-26 10:21:25",
+{
+    "updated":  "2026-11-29T04:31:00Z",
+    "updatedKr":  "2026-11-29 13:31:00",
     "frozenDow":  "Thursday",
     "reviewRange":  "2026-11-23~2026-11-27",
     "previewRange":  "2026-11-30~2026-12-05",
@@ -16,8 +16,8 @@
                          "indicator":  "CB Consumer Confidence",
                          "period":  "Nov",
                          "actual":  "103.3",
-                         "forecast":  "92.5",
-                         "previous":  "91.7",
+                         "forecast":  "92.4",
+                         "previous":  "91.9",
                          "type":  "review"
                      },
                      {
@@ -32,22 +32,7 @@
                          "period":  "Q3",
                          "actual":  "4.3%",
                          "forecast":  "3.4%",
-                         "previous":  "3.4%",
-                         "type":  "review"
-                     },
-                     {
-                         "id":  "561647",
-                         "datetime":  "2026/11/25 22:30:00",
-                         "date":  "11/25",
-                         "time":  "22:30",
-                         "flagKey":  "United_States",
-                         "currency":  "USD",
-                         "importance":  3,
-                         "indicator":  "Initial Jobless Claims",
-                         "period":  "",
-                         "actual":  "189K",
-                         "forecast":  "201K",
-                         "previous":  "203K",
+                         "previous":  "2.2%",
                          "type":  "review"
                      },
                      {
@@ -62,7 +47,7 @@
                          "period":  "Oct",
                          "actual":  "0.2%",
                          "forecast":  "0.7%",
-                         "previous":  "1.9%",
+                         "previous":  "2.0%",
                          "type":  "review"
                      },
                      {
@@ -77,23 +62,7 @@
                          "period":  "Oct",
                          "actual":  "3.8%",
                          "forecast":  "3.8%",
-                         "previous":  "3.6%",
-                         "type":  "review",
-                         "pinned":  true
-                     },
-                     {
-                         "id":  "560731",
-                         "datetime":  "2026/11/25 22:30:00",
-                         "date":  "11/25",
-                         "time":  "22:30",
-                         "flagKey":  "United_States",
-                         "currency":  "USD",
-                         "importance":  3,
-                         "indicator":  "Core PCE (MoM)",
-                         "period":  "Oct",
-                         "actual":  "0.3%",
-                         "forecast":  "0.3%",
-                         "previous":  "0.3%",
+                         "previous":  "3.7%",
                          "type":  "review",
                          "pinned":  true
                      },
@@ -114,22 +83,6 @@
                          "pinned":  true
                      },
                      {
-                         "id":  "560730",
-                         "datetime":  "2026/11/25 22:30:00",
-                         "date":  "11/25",
-                         "time":  "22:30",
-                         "flagKey":  "United_States",
-                         "currency":  "USD",
-                         "importance":  3,
-                         "indicator":  "Headline PCE (MoM)",
-                         "period":  "Oct",
-                         "actual":  "0.3%",
-                         "forecast":  "0.3%",
-                         "previous":  "0.5%",
-                         "type":  "review",
-                         "pinned":  true
-                     },
-                     {
                          "id":  "560750",
                          "datetime":  "2026/11/26 00:00:00",
                          "date":  "11/26",
@@ -141,7 +94,7 @@
                          "period":  "Oct",
                          "actual":  "701K",
                          "forecast":  "650K",
-                         "previous":  "676K",
+                         "previous":  "614K",
                          "type":  "review"
                      },
                      {
@@ -178,21 +131,6 @@
                          "type":  "preview"
                      },
                      {
-                         "id":  "jp_ip_1130",
-                         "datetime":  "2026/11/30 08:50:00",
-                         "date":  "11/30",
-                         "time":  "08:50",
-                         "flagKey":  "Japan",
-                         "currency":  "JPY",
-                         "importance":  3,
-                         "indicator":  "Industrial Production MoM Prel",
-                         "period":  "Oct",
-                         "actual":  "",
-                         "forecast":  "0.3%",
-                         "previous":  "2.0%",
-                         "type":  "preview"
-                     },
-                     {
                          "id":  "kr_exports_1201",
                          "datetime":  "2026/12/01 09:00:00",
                          "date":  "12/1",
@@ -208,7 +146,7 @@
                          "type":  "preview"
                      },
                      {
-                         "id":  "us_ism_mfg_1202",
+                         "id":  "561211",
                          "datetime":  "2026/12/02 00:00:00",
                          "date":  "12/2",
                          "time":  "00:00",
@@ -218,14 +156,14 @@
                          "indicator":  "ISM Manufacturing PMI",
                          "period":  "Nov",
                          "actual":  "",
-                         "forecast":  "",
-                         "previous":  "55.3",
+                         "forecast":  "55.2",
+                         "previous":  "55.5",
                          "type":  "preview"
                      },
                      {
-                         "id":  "us_jolts_1203",
-                         "datetime":  "2026/12/03 00:00:00",
-                         "date":  "12/3",
+                         "id":  "561213",
+                         "datetime":  "2026/12/02 00:00:00",
+                         "date":  "12/2",
                          "time":  "00:00",
                          "flagKey":  "United_States",
                          "currency":  "USD",
@@ -234,13 +172,13 @@
                          "period":  "Oct",
                          "actual":  "",
                          "forecast":  "",
-                         "previous":  "",
+                         "previous":  "7.523M",
                          "type":  "preview"
                      },
                      {
-                         "id":  "us_adp_1203",
-                         "datetime":  "2026/12/03 22:15:00",
-                         "date":  "12/3",
+                         "id":  "561272",
+                         "datetime":  "2026/12/02 22:15:00",
+                         "date":  "12/2",
                          "time":  "22:15",
                          "flagKey":  "United_States",
                          "currency":  "USD",
@@ -249,11 +187,11 @@
                          "period":  "Nov",
                          "actual":  "",
                          "forecast":  "",
-                         "previous":  "",
+                         "previous":  "86K",
                          "type":  "preview"
                      },
                      {
-                         "id":  "us_ism_svc_1204",
+                         "id":  "561374",
                          "datetime":  "2026/12/04 00:00:00",
                          "date":  "12/4",
                          "time":  "00:00",
@@ -263,29 +201,14 @@
                          "indicator":  "ISM Services PMI",
                          "period":  "Nov",
                          "actual":  "",
-                         "forecast":  "",
-                         "previous":  "",
+                         "forecast":  "54.5",
+                         "previous":  "54.5",
                          "type":  "preview"
                      },
                      {
-                         "id":  "us_claims_1204",
+                         "id":  "561478",
                          "datetime":  "2026/12/04 22:30:00",
                          "date":  "12/4",
-                         "time":  "22:30",
-                         "flagKey":  "United_States",
-                         "currency":  "USD",
-                         "importance":  3,
-                         "indicator":  "Initial Jobless Claims",
-                         "period":  "",
-                         "actual":  "",
-                         "forecast":  "",
-                         "previous":  "189K",
-                         "type":  "preview"
-                     },
-                     {
-                         "id":  "us_nfp_1205",
-                         "datetime":  "2026/12/05 22:30:00",
-                         "date":  "12/5",
                          "time":  "22:30",
                          "flagKey":  "United_States",
                          "currency":  "USD",
@@ -293,15 +216,15 @@
                          "indicator":  "Nonfarm Payrolls",
                          "period":  "Nov",
                          "actual":  "",
-                         "forecast":  "",
-                         "previous":  "",
+                         "forecast":  "90K",
+                         "previous":  "165K",
                          "type":  "preview",
                          "pinned":  true
                      },
                      {
-                         "id":  "us_unemp_1205",
-                         "datetime":  "2026/12/05 22:30:00",
-                         "date":  "12/5",
+                         "id":  "561485",
+                         "datetime":  "2026/12/04 22:30:00",
+                         "date":  "12/4",
                          "time":  "22:30",
                          "flagKey":  "United_States",
                          "currency":  "USD",
@@ -309,8 +232,8 @@
                          "indicator":  "Unemployment Rate",
                          "period":  "Nov",
                          "actual":  "",
-                         "forecast":  "",
-                         "previous":  "",
+                         "forecast":  "4.1%",
+                         "previous":  "4.1%",
                          "type":  "preview",
                          "pinned":  true
                      }
