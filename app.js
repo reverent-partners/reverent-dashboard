@@ -4117,6 +4117,202 @@ function setupShillerFilters() {
   });
 }
 
+// ─── US Inflation (CPI · PCE, monthly) — Home view section 5 ───
+// Data: inflation.json, written by fetch-inflation.ps1 (BLS API for CPI,
+// BEA NIPA flat file for PCE). The 5-min market timer polls it only while a
+// new month is due, so the file changes right after each release.
+const INFLATION_URL = './inflation.json';
+const INFL_SERIES = [
+  { key: 'cpi',      label: 'CPI',      color: '#1e3a5f', dash: [] },
+  { key: 'core_cpi', label: 'Core CPI', color: '#1e3a5f', dash: [5, 4] },
+  { key: 'pce',      label: 'PCE',      color: '#b89968', dash: [] },
+  { key: 'core_pce', label: 'Core PCE', color: '#b89968', dash: [5, 4] },
+];
+let inflCache = null;
+let inflChart = null;
+let inflMetric = 'yoy';
+let inflRange = 3;
+
+async function loadInflation() {
+  try {
+    const res = await fetch(`${INFLATION_URL}?_=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    inflCache = await res.json();
+    renderInflation();
+  } catch (err) {
+    console.warn('Inflation fetch failed:', err);
+    const el = document.getElementById('inflCards');
+    if (el) el.innerHTML = '<p class="note">물가 데이터를 불러오지 못했습니다.</p>';
+  }
+}
+
+function _inflSeries(key) {
+  return ((inflCache && inflCache.series) || []).find(s => s.key === key) || null;
+}
+
+function _inflFmt(v, plus) {
+  if (v === null || v === undefined || isNaN(v)) return '—';
+  const s = Number(v).toFixed(1);
+  return plus && v > 0 ? `+${s}` : s;
+}
+
+function _inflMonthLabel(m) {
+  const [y, mo] = String(m || '').split('-');
+  return y && mo ? `${y}.${mo}` : '';
+}
+
+function renderInflation() {
+  if (!inflCache) return;
+  const cards = document.getElementById('inflCards');
+  if (cards) {
+    cards.innerHTML = INFL_SERIES.map(def => {
+      const s = _inflSeries(def.key);
+      const L = s && s.latest;
+      if (!L) return '';
+      // YoY can be missing for a month whose year-ago base was never published
+      // (2025.10 CPI skipped in the shutdown) — fall back to the newest month with YoY.
+      let yoy = L.yoy, yoyMonth = L.month, prevYoy = L.prevYoy;
+      if (yoy === null || yoy === undefined) {
+        const rows = (s.monthly || []).filter(r => r.yoy !== null && r.yoy !== undefined);
+        const last = rows[rows.length - 1];
+        const prev = rows[rows.length - 2];
+        if (last) { yoy = last.yoy; yoyMonth = last.m; prevYoy = prev ? prev.yoy : null; }
+      }
+      const d = (yoy !== null && prevYoy !== null && prevYoy !== undefined) ? Math.round((yoy - prevYoy) * 10) / 10 : null;
+      const dCls = d === null || d === 0 ? '' : (d > 0 ? 'up' : 'down');
+      const dTxt = d === null ? '' : ` · 전월比 <span class="${dCls}">${d > 0 ? '▲' : d < 0 ? '▼' : ''}${Math.abs(d).toFixed(1)}%p</span>`;
+      const yoyNote = yoyMonth !== L.month
+        ? `<div class="infl-card-sub">${_inflMonthLabel(L.month)} YoY 미산출(전년 동월 미발표)</div>` : '';
+      return `
+        <div class="infl-card" style="--infl-c:${def.color}">
+          <div class="infl-card-label"><span>${def.label}</span><span class="infl-card-month">${_inflMonthLabel(yoyMonth)}</span></div>
+          <div class="infl-card-main"><span class="infl-card-value">${_inflFmt(yoy)}%</span><span class="infl-card-unit">YoY</span></div>
+          <div class="infl-card-sub">MoM ${_inflFmt(L.mom, true)}% (${_inflMonthLabel(L.month)})${dTxt}</div>
+          ${yoyNote}
+        </div>`;
+    }).join('');
+  }
+
+  // Range: last N years of months, anchored on the newest month in the file.
+  const allMonths = Array.from(new Set(INFL_SERIES.flatMap(def => {
+    const s = _inflSeries(def.key);
+    return s ? (s.monthly || []).map(r => r.m) : [];
+  }))).sort();
+  const newest = allMonths[allMonths.length - 1];
+  let cutoff = '';
+  if (newest) {
+    const [y, m] = newest.split('-').map(Number);
+    const d = new Date(Date.UTC(y, m - 1, 1));
+    d.setUTCMonth(d.getUTCMonth() - (inflRange * 12 - 1));
+    cutoff = d.toISOString().slice(0, 7);
+  }
+  const months = allMonths.filter(m => m >= cutoff);
+  drawInflationChart(months);
+  renderInflationTable(months);
+
+  const note = document.getElementById('inflNote');
+  if (note && inflCache.updatedKr && !note.dataset.stamped) {
+    note.insertAdjacentHTML('beforeend', ` 마지막 갱신 ${inflCache.updatedKr.slice(0, 16)} KST.`);
+    note.dataset.stamped = '1';
+  }
+}
+
+function drawInflationChart(months) {
+  if (typeof Chart === 'undefined') return;
+  const ctx = document.getElementById('inflChart');
+  if (!ctx) return;
+  if (inflChart) inflChart.destroy();
+  const datasets = INFL_SERIES.map(def => {
+    const s = _inflSeries(def.key);
+    const byM = {};
+    (s ? s.monthly : []).forEach(r => { byM[r.m] = r[inflMetric]; });
+    return {
+      label: def.label,
+      data: months.map(m => (byM[m] === undefined ? null : byM[m])),
+      borderColor: def.color,
+      backgroundColor: def.color,
+      borderDash: def.dash,
+      borderWidth: 2,
+      pointRadius: inflRange === 1 ? 2.5 : 0,
+      pointHoverRadius: 4,
+      tension: 0.15,
+      spanGaps: false,
+      fill: false,
+    };
+  });
+  if (inflMetric === 'yoy') {
+    datasets.push({
+      label: 'Fed 목표 2%',
+      data: months.map(() => 2),
+      borderColor: '#9ca3af',
+      borderWidth: 1,
+      borderDash: [2, 3],
+      pointRadius: 0,
+      fill: false,
+    });
+  }
+  inflChart = new Chart(ctx, {
+    type: 'line',
+    data: { labels: months.map(_inflMonthLabel), datasets },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      interaction: { mode: 'index', intersect: false },
+      plugins: {
+        legend: { display: true, position: 'top', labels: { font: { size: 11 }, boxWidth: 24 } },
+        tooltip: {
+          callbacks: {
+            label: (c) => `${c.dataset.label}: ${c.parsed.y === null ? '—' : c.parsed.y.toFixed(1) + '%'}`,
+          },
+        },
+      },
+      scales: {
+        x: { ticks: { maxRotation: 0, autoSkip: true, maxTicksLimit: 12, font: { size: 11 } }, grid: { display: false } },
+        y: {
+          beginAtZero: inflMetric === 'mom',
+          ticks: { font: { size: 11 }, callback: (v) => `${Number(v).toFixed(1)}%` },
+          grid: { color: '#e9ecf0' },
+        },
+      },
+    },
+  });
+}
+
+function renderInflationTable(months) {
+  const el = document.getElementById('inflTable');
+  if (!el) return;
+  const maps = INFL_SERIES.map(def => {
+    const s = _inflSeries(def.key);
+    const byM = {};
+    (s ? s.monthly : []).forEach(r => { byM[r.m] = r; });
+    return byM;
+  });
+  const cell = (v, plus) => (v === null || v === undefined)
+    ? '<td class="na">—</td>' : `<td>${_inflFmt(v, plus)}</td>`;
+  const head = `<tr><th rowspan="2">월</th>${INFL_SERIES.map(d => `<th colspan="2" style="text-align:center">${d.label}</th>`).join('')}</tr>
+    <tr>${INFL_SERIES.map(() => '<th>YoY</th><th>MoM</th>').join('')}</tr>`;
+  const body = months.slice().reverse().map(m => `<tr><td>${_inflMonthLabel(m)}</td>${
+    maps.map(byM => { const r = byM[m] || {}; return cell(r.yoy) + cell(r.mom, true); }).join('')
+  }</tr>`).join('');
+  el.innerHTML = `<table class="infl-table"><thead>${head}</thead><tbody>${body}</tbody></table>
+    <p class="note">단위: %. 2025.10 CPI는 미 정부 셧다운으로 미발표 → 2025.10·2025.11 MoM과 2026.10 YoY 공란.</p>`;
+}
+
+function setupInflationFilters() {
+  const bind = (id, attr, apply) => {
+    document.querySelectorAll(`#${id} .filter-btn`).forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll(`#${id} .filter-btn`).forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        apply(btn.dataset[attr]);
+        renderInflation();
+      });
+    });
+  };
+  bind('inflMetricFilter', 'metric', v => { inflMetric = v; });
+  bind('inflRangeFilter', 'range', v => { inflRange = parseInt(v, 10) || 3; });
+}
+
 // ─── Capital Market: per-card weekly comment (localStorage) ──
 // Each card (Index / Rate / Commodity / FX) has an editable comment toggle.
 // User types → FIX → saved to localStorage under `capmkt-comment-{key}`,
@@ -4253,6 +4449,7 @@ setupWeeklyFilters();
 setupNewsFilters();
 setupSemiconFilters();
 setupShillerFilters();
+setupInflationFilters();
 setupFedWatchFilters();
 setupCapMktComments();
 setupDashboardMacroComment();
@@ -4351,6 +4548,7 @@ loadCalendar();
 loadData();
 loadWeeklyCalendar();
 loadShiller();
+loadInflation();
 loadFedWatch();
 loadDealsIndex();
 // Manual refresh mode — no setInterval. Data is re-fetched only when:

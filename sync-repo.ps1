@@ -66,6 +66,26 @@ if (-not [string]::IsNullOrWhiteSpace($us)) {
     }
 }
 
+# ── 3.5. US inflation (CPI/PCE) — primary host only, release-aware ──
+#     Rides this 5-min task so a new BLS/BEA print lands within minutes of
+#     release without registering another scheduled task. fetch-inflation.ps1
+#     exits immediately when last month is already in the file, and otherwise
+#     throttles itself (25 min around the 21:30/22:30 KST release window,
+#     2 h elsewhere) to stay under BLS's 25 keyless queries/day.
+$roleGuard = Join-Path $root 'ops\role.ps1'
+$isPrimary = $true
+if (Test-Path -LiteralPath $roleGuard) { . $roleGuard; $isPrimary = [bool](Test-ReverentRole 'primary') }
+$inflScript = Join-Path $root 'fetch-inflation.ps1'
+if ($isPrimary -and (Test-Path -LiteralPath $inflScript)) {
+    & powershell -NoProfile -ExecutionPolicy Bypass -File $inflScript -Quiet 2>&1 | Out-Null
+    $inf = & git -C $root status --porcelain inflation.json 2>&1
+    if (-not [string]::IsNullOrWhiteSpace($inf)) {
+        $ts = '{0:yyyy-MM-dd HH:mm}' -f (Get-Date)
+        & git -C $root add inflation.json 2>&1 | Out-Null
+        & git -C $root commit -m "US inflation data $ts (auto)" 2>&1 | Out-Null
+    }
+}
+
 # ── 4. OUTBOUND: push committed local commits origin doesn't have yet ──
 $ahead = & git -C $root rev-list --count origin/main..HEAD 2>&1
 if (($ahead -match '^\d+$') -and ([int]$ahead -gt 0)) {

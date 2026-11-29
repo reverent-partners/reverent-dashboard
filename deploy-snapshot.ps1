@@ -130,6 +130,11 @@ Write-Host ""
 Write-Host "[2.7/5] Refresh Shiller P/E ratio..." -ForegroundColor Yellow
 & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $root 'fetch-shiller.ps1')
 
+# 2.72. Refresh US inflation (CPI/PCE) — release-aware, no-op when current
+Write-Host ""
+Write-Host "[2.72/5] Refresh US inflation (CPI/PCE)..." -ForegroundColor Yellow
+& powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $root 'fetch-inflation.ps1')
+
 # 2.75. Refresh FX (Naver Seoul-close basis — overrides Yahoo NY-close)
 Write-Host ""
 Write-Host "[2.75/5] Refresh FX (Naver Seoul-close)..." -ForegroundColor Yellow
@@ -218,7 +223,7 @@ if ([string]::IsNullOrWhiteSpace($gitStatus)) {
     # the fetch phase. Without this, `git add -A` would stage their deletion
     # and we'd accidentally push removals to the repo.
     $criticalCodeFiles = @(
-        'refresh.ps1', 'fetch-calendar.ps1', 'fetch-shiller.ps1', 'fetch-fedwatch.ps1',
+        'refresh.ps1', 'fetch-calendar.ps1', 'fetch-shiller.ps1', 'fetch-fedwatch.ps1', 'fetch-inflation.ps1',
         'fetch-trade.ps1', 'fetch-dart-valuation.ps1', 'fetch-ipo.ps1', 'fetch-peer.ps1',
         'fetch-cd91-history.ps1', 'fetch-cd91.ps1',
         'serve.ps1', 'app.js', 'macro.js', 'chat.js', 'index.html', 'styles.css'

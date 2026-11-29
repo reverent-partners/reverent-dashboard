@@ -707,6 +707,99 @@ html, body {
 }
 
 /* ============================================================
+   US Inflation section (home page bottom, #5)
+   ============================================================ */
+.infl-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.infl-card {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 10px 12px;
+  background: var(--card-bg);
+  border-top: 3px solid var(--infl-c, var(--navy));
+}
+.infl-card-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+  letter-spacing: 0.4px;
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+}
+.infl-card-month { font-weight: 500; color: var(--text-light); }
+.infl-card-main {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-top: 4px;
+}
+.infl-card-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--navy);
+  font-variant-numeric: tabular-nums;
+}
+.infl-card-unit { font-size: 11px; color: var(--text-muted); }
+.infl-card-sub {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+  font-variant-numeric: tabular-nums;
+}
+.infl-card-sub .up { color: var(--negative); font-weight: 600; }
+.infl-card-sub .down { color: var(--positive); font-weight: 600; }
+.infl-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.infl-chart-wrap {
+  position: relative;
+  height: 260px;
+  width: 100%;
+}
+.infl-table-fold { margin-top: 12px; }
+.infl-table-fold > summary {
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--navy);
+}
+.infl-table-scroll { overflow-x: auto; margin-top: 8px; max-height: 360px; overflow-y: auto; }
+.infl-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.infl-table th, .infl-table td {
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--border);
+  text-align: right;
+}
+.infl-table th:first-child, .infl-table td:first-child { text-align: left; }
+.infl-table thead th {
+  position: sticky;
+  top: 0;
+  background: #f7f8fa;
+  color: var(--text-muted);
+  font-weight: 700;
+  font-size: 11px;
+}
+.infl-table td.na { color: var(--text-light); }
+@media (max-width: 900px) {
+  .infl-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ============================================================
    Semiconductor Peer & IPO view
    ============================================================ */
 .peer-meta {
