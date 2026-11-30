@@ -4247,19 +4247,6 @@ function drawInflationChart(months) {
       pointRadius: inflRange === 1 ? 2.5 : 0, pointHoverRadius: 4,
       tension: 0.15, spanGaps: false, fill: false };
   });
-  if (inflMetric === 'yoy') {
-    datasets.push({
-      label: 'Fed 목표 2%',
-      type: 'line',
-      data: months.map(() => 2),
-      borderColor: '#9ca3af',
-      borderWidth: 1,
-      borderDash: [2, 3],
-      pointRadius: 0,
-      fill: false,
-      order: 0,
-    });
-  }
   inflChart = new Chart(ctx, {
     data: { labels: months.map(_inflMonthLabel), datasets },
     options: {
