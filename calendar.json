@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-11-26T23:10:28Z",
-    "updatedKr":  "2026-11-27 08:10:28",
+    "updated":  "2026-11-30T22:00:32Z",
+    "updatedKr":  "2026-12-01 07:00:32",
     "countries":  [
                       "5",
                       "35",
@@ -21,8 +21,8 @@
                        "indicator":  "CB Consumer Confidence",
                        "period":  "Nov",
                        "actual":  "103.3",
-                       "forecast":  "92.5",
-                       "previous":  "91.7",
+                       "forecast":  "92.4",
+                       "previous":  "91.9",
                        "type":  "review"
                    },
                    {
@@ -37,22 +37,7 @@
                        "period":  "Q3",
                        "actual":  "4.3%",
                        "forecast":  "3.4%",
-                       "previous":  "3.4%",
-                       "type":  "review"
-                   },
-                   {
-                       "id":  "561647",
-                       "datetime":  "2026/11/25 22:30:00",
-                       "date":  "11/25",
-                       "time":  "22:30",
-                       "flagKey":  "United_States",
-                       "currency":  "USD",
-                       "importance":  3,
-                       "indicator":  "Initial Jobless Claims",
-                       "period":  "",
-                       "actual":  "189K",
-                       "forecast":  "201K",
-                       "previous":  "203K",
+                       "previous":  "2.2%",
                        "type":  "review"
                    },
                    {
@@ -67,7 +52,7 @@
                        "period":  "Oct",
                        "actual":  "0.2%",
                        "forecast":  "0.7%",
-                       "previous":  "1.9%",
+                       "previous":  "2.0%",
                        "type":  "review"
                    },
                    {
@@ -82,23 +67,7 @@
                        "period":  "Oct",
                        "actual":  "3.8%",
                        "forecast":  "3.8%",
-                       "previous":  "3.6%",
-                       "type":  "review",
-                       "pinned":  true
-                   },
-                   {
-                       "id":  "560731",
-                       "datetime":  "2026/11/25 22:30:00",
-                       "date":  "11/25",
-                       "time":  "22:30",
-                       "flagKey":  "United_States",
-                       "currency":  "USD",
-                       "importance":  3,
-                       "indicator":  "Core PCE (MoM)",
-                       "period":  "Oct",
-                       "actual":  "0.3%",
-                       "forecast":  "0.3%",
-                       "previous":  "0.3%",
+                       "previous":  "3.7%",
                        "type":  "review",
                        "pinned":  true
                    },
@@ -119,22 +88,6 @@
                        "pinned":  true
                    },
                    {
-                       "id":  "560730",
-                       "datetime":  "2026/11/25 22:30:00",
-                       "date":  "11/25",
-                       "time":  "22:30",
-                       "flagKey":  "United_States",
-                       "currency":  "USD",
-                       "importance":  3,
-                       "indicator":  "Headline PCE (MoM)",
-                       "period":  "Oct",
-                       "actual":  "0.3%",
-                       "forecast":  "0.3%",
-                       "previous":  "0.5%",
-                       "type":  "review",
-                       "pinned":  true
-                   },
-                   {
                        "id":  "560750",
                        "datetime":  "2026/11/26 00:00:00",
                        "date":  "11/26",
@@ -146,7 +99,7 @@
                        "period":  "Oct",
                        "actual":  "701K",
                        "forecast":  "650K",
-                       "previous":  "676K",
+                       "previous":  "614K",
                        "type":  "review"
                    },
                    {
