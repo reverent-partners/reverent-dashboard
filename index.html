@@ -315,30 +315,9 @@
         </div>
       </section>
 
-      <!-- Section 4: Shiller P/E (CAPE) Ratio -->
-      <section class="block">
-        <h2 class="block-title"><span class="num">4</span> Shiller P/E (CAPE) Ratio</h2>
-        <div class="shiller-head">
-          <div class="shiller-stats">
-            <div class="shiller-current">
-              <span class="shiller-label">현재</span>
-              <span class="shiller-value" id="shillerCurrent">—</span>
-              <span class="shiller-date" id="shillerDate"></span>
-            </div>
-          </div>
-          <div class="filter-btns" id="shillerRangeFilter">
-            <button class="filter-btn" data-range="5y">5년</button>
-            <button class="filter-btn active" data-range="20y">20년</button>
-            <button class="filter-btn" data-range="all">전체 (1871~)</button>
-          </div>
-        </div>
-        <div class="shiller-chart-wrap"><canvas id="shillerChart"></canvas></div>
-        <p class="note">Source: <a href="https://www.multpl.com/shiller-pe/table/by-month" target="_blank" rel="noopener">multpl.com</a> · 현재 값은 일별 갱신, 과거는 월말 종가 기준 CAPE.</p>
-      </section>
-
-      <!-- Section 5: US Inflation (CPI · PCE, monthly) -->
+      <!-- Section 4: US Inflation (CPI · PCE, monthly) -->
       <section class="block" id="inflationBlock">
-        <h2 class="block-title"><span class="num">5</span> 물가지표 — 미국 CPI · PCE (월별)</h2>
+        <h2 class="block-title"><span class="num">4</span> 물가지표 — 미국 CPI · PCE (월별)</h2>
         <div class="infl-cards" id="inflCards"></div>
         <div class="infl-controls">
           <div class="filter-btns" id="inflMetricFilter">
@@ -357,6 +336,27 @@
           <div class="infl-table-scroll" id="inflTable"></div>
         </details>
         <p class="note" id="inflNote">Source: <a href="https://www.bls.gov/cpi/" target="_blank" rel="noopener">BLS</a> (CPI-U · YoY 원계열 / MoM 계절조정) · <a href="https://www.bea.gov/data/personal-consumption-expenditures-price-index" target="_blank" rel="noopener">BEA</a> (PCE 가격지수, 계절조정) · 새 발표 시 자동 갱신.</p>
+      </section>
+
+      <!-- Section 5: Shiller P/E (CAPE) Ratio -->
+      <section class="block">
+        <h2 class="block-title"><span class="num">5</span> Shiller P/E (CAPE) Ratio</h2>
+        <div class="shiller-head">
+          <div class="shiller-stats">
+            <div class="shiller-current">
+              <span class="shiller-label">현재</span>
+              <span class="shiller-value" id="shillerCurrent">—</span>
+              <span class="shiller-date" id="shillerDate"></span>
+            </div>
+          </div>
+          <div class="filter-btns" id="shillerRangeFilter">
+            <button class="filter-btn" data-range="5y">5년</button>
+            <button class="filter-btn active" data-range="20y">20년</button>
+            <button class="filter-btn" data-range="all">전체 (1871~)</button>
+          </div>
+        </div>
+        <div class="shiller-chart-wrap"><canvas id="shillerChart"></canvas></div>
+        <p class="note">Source: <a href="https://www.multpl.com/shiller-pe/table/by-month" target="_blank" rel="noopener">multpl.com</a> · 현재 값은 일별 갱신, 과거는 월말 종가 기준 CAPE.</p>
       </section>
 
       <footer class="site-footer">

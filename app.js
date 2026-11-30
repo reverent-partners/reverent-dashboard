@@ -4129,10 +4129,10 @@ function setupShillerFilters() {
 // new month is due, so the file changes right after each release.
 const INFLATION_URL = './inflation.json';
 const INFL_SERIES = [
-  { key: 'cpi',      label: 'CPI',      color: '#1e3a5f', dash: [] },
-  { key: 'core_cpi', label: 'Core CPI', color: '#1e3a5f', dash: [5, 4] },
-  { key: 'pce',      label: 'PCE',      color: '#b89968', dash: [] },
-  { key: 'core_pce', label: 'Core PCE', color: '#b89968', dash: [5, 4] },
+  { key: 'cpi',      label: 'CPI',      color: '#1e3a5f', dash: [], chartType: 'bar' },
+  { key: 'core_cpi', label: 'Core CPI', color: '#1e3a5f', dash: [5, 4], chartType: 'line' },
+  { key: 'pce',      label: 'PCE',      color: '#b89968', dash: [], chartType: 'bar' },
+  { key: 'core_pce', label: 'Core PCE', color: '#b89968', dash: [5, 4], chartType: 'line' },
 ];
 let inflCache = null;
 let inflChart = null;
@@ -4232,33 +4232,35 @@ function drawInflationChart(months) {
     const s = _inflSeries(def.key);
     const byM = {};
     (s ? s.monthly : []).forEach(r => { byM[r.m] = r[inflMetric]; });
-    return {
+    const isBar = def.chartType === 'bar';
+    const base = {
       label: def.label,
       data: months.map(m => (byM[m] === undefined ? null : byM[m])),
       borderColor: def.color,
-      backgroundColor: def.color,
-      borderDash: def.dash,
-      borderWidth: 2,
-      pointRadius: inflRange === 1 ? 2.5 : 0,
-      pointHoverRadius: 4,
-      tension: 0.15,
-      spanGaps: false,
-      fill: false,
+      backgroundColor: isBar ? (def.color + '55') : def.color,
+      order: isBar ? 2 : 1,
     };
+    if (isBar) {
+      return { ...base, type: 'bar', borderWidth: 1, barPercentage: 0.6, categoryPercentage: 0.8 };
+    }
+    return { ...base, type: 'line', borderDash: def.dash, borderWidth: 2,
+      pointRadius: inflRange === 1 ? 2.5 : 0, pointHoverRadius: 4,
+      tension: 0.15, spanGaps: false, fill: false };
   });
   if (inflMetric === 'yoy') {
     datasets.push({
       label: 'Fed 목표 2%',
+      type: 'line',
       data: months.map(() => 2),
       borderColor: '#9ca3af',
       borderWidth: 1,
       borderDash: [2, 3],
       pointRadius: 0,
       fill: false,
+      order: 0,
     });
   }
   inflChart = new Chart(ctx, {
-    type: 'line',
     data: { labels: months.map(_inflMonthLabel), datasets },
     options: {
       responsive: true,
