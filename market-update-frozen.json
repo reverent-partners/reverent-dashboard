@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-11-29T04:31:00Z",
-    "updatedKr":  "2026-11-29 13:31:00",
+    "updated":  "2026-12-01T22:00:34Z",
+    "updatedKr":  "2026-12-02 07:00:34",
     "frozenDow":  "Thursday",
     "reviewRange":  "2026-11-23~2026-11-27",
     "previewRange":  "2026-11-30~2026-12-05",
@@ -155,10 +155,10 @@
                          "importance":  3,
                          "indicator":  "ISM Manufacturing PMI",
                          "period":  "Nov",
-                         "actual":  "",
-                         "forecast":  "55.2",
+                         "actual":  "55.4",
+                         "forecast":  "55.0",
                          "previous":  "55.5",
-                         "type":  "preview"
+                         "type":  "review"
                      },
                      {
                          "id":  "561213",
@@ -170,10 +170,10 @@
                          "importance":  3,
                          "indicator":  "JOLTS Job Openings",
                          "period":  "Oct",
-                         "actual":  "",
-                         "forecast":  "",
+                         "actual":  "7.739M",
+                         "forecast":  "7.440M",
                          "previous":  "7.523M",
-                         "type":  "preview"
+                         "type":  "review"
                      },
                      {
                          "id":  "561272",
