@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-01T22:00:08Z",
-    "updatedKr":  "2026-12-02 07:00:08",
+    "updated":  "2026-12-01T23:13:32Z",
+    "updatedKr":  "2026-12-02 08:13:32",
     "index":  [
                   {
                       "key":  "KOSPI",
@@ -54,7 +54,7 @@
                       "mom":  -1.45,
                       "ytd":  6.73,
                       "type":  "pct",
-                      "asOf":  "2026-12-02T07:00:18",
+                      "asOf":  "2026-12-02T07:15:59",
                       "ok":  true
                   },
                   {
@@ -142,23 +142,23 @@
                       {
                           "key":  "WTI",
                           "symbol":  "CL=F",
-                          "current":  86.37,
-                          "wow":  5.27,
-                          "mom":  -10.46,
-                          "ytd":  50.68,
+                          "current":  86.18,
+                          "wow":  5.03,
+                          "mom":  -10.66,
+                          "ytd":  50.35,
                           "type":  "pct",
-                          "asOf":  "2026-12-02T06:50:16",
+                          "asOf":  "2026-12-02T08:03:40",
                           "ok":  true
                       },
                       {
                           "key":  "GOLD",
                           "symbol":  "GC=F",
-                          "current":  3630,
+                          "current":  3629.9,
                           "wow":  1.91,
                           "mom":  -8.56,
                           "ytd":  -16.16,
                           "type":  "pct",
-                          "asOf":  "2026-12-02T06:50:17",
+                          "asOf":  "2026-12-02T08:03:43",
                           "ok":  true
                       },
                       {
@@ -169,7 +169,7 @@
                           "mom":  -14.54,
                           "ytd":  -0.85,
                           "type":  "pct",
-                          "asOf":  "2026-12-02T06:50:17",
+                          "asOf":  "2026-12-02T08:03:42",
                           "ok":  true
                       },
                       {
@@ -188,56 +188,56 @@
                {
                    "key":  "USDKRW",
                    "symbol":  "KRW=X",
-                   "current":  1327.2,
-                   "wow":  -1.03,
-                   "mom":  0.13,
-                   "ytd":  -8.07,
+                   "current":  1328.36,
+                   "wow":  -0.94,
+                   "mom":  0.21,
+                   "ytd":  -7.99,
                    "type":  "pct",
-                   "asOf":  "2026-12-02T07:00:03",
+                   "asOf":  "2026-12-02T08:13:31",
                    "ok":  true
                },
                {
                    "key":  "USDEUR",
                    "symbol":  "EURUSD=X",
-                   "current":  0.9206,
-                   "wow":  0.42,
-                   "mom":  2.71,
-                   "ytd":  8.18,
+                   "current":  0.9204,
+                   "wow":  0.4,
+                   "mom":  2.69,
+                   "ytd":  8.15,
                    "type":  "pct",
-                   "asOf":  "2026-12-02T07:00:04",
+                   "asOf":  "2026-12-02T08:13:31",
                    "ok":  true
                },
                {
                    "key":  "USDJPY",
                    "symbol":  "JPY=X",
-                   "current":  160.791,
-                   "wow":  1.12,
-                   "mom":  1.97,
-                   "ytd":  2.59,
+                   "current":  160.765,
+                   "wow":  1.1,
+                   "mom":  1.96,
+                   "ytd":  2.57,
                    "type":  "pct",
-                   "asOf":  "2026-12-02T07:00:01",
+                   "asOf":  "2026-12-02T08:13:33",
                    "ok":  true
                },
                {
                    "key":  "USDCNY",
                    "symbol":  "CNY=X",
-                   "current":  6.6628,
-                   "wow":  -0.02,
-                   "mom":  0.03,
-                   "ytd":  -4.76,
+                   "current":  6.6528,
+                   "wow":  -0.17,
+                   "mom":  -0.12,
+                   "ytd":  -4.91,
                    "type":  "pct",
-                   "asOf":  "2026-12-02T06:51:52",
+                   "asOf":  "2026-12-02T07:44:17",
                    "ok":  true
                },
                {
                    "key":  "DXY",
                    "symbol":  "DX-Y.NYB",
-                   "current":  104.743,
-                   "wow":  0.9,
-                   "mom":  2.94,
-                   "ytd":  6.42,
+                   "current":  104.725,
+                   "wow":  0.88,
+                   "mom":  2.92,
+                   "ytd":  6.41,
                    "type":  "pct",
-                   "asOf":  "2026-12-02T06:50:08",
+                   "asOf":  "2026-12-02T08:03:33",
                    "ok":  true
                }
            ],
