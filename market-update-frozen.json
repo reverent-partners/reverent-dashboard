@@ -140,8 +140,8 @@
                          "importance":  3,
                          "indicator":  "Exports YoY",
                          "period":  "Nov",
-                         "actual":  "",
-                         "forecast":  "",
+                         "actual":  "100.2%",
+                         "forecast":  "96.8%",
                          "previous":  "93.9%",
                          "type":  "preview"
                      },

@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-01T22:00:33Z",
-    "updatedKr":  "2026-12-02 07:00:33",
+    "updated":  "2026-12-01T23:13:16Z",
+    "updatedKr":  "2026-12-02 08:13:16",
     "countries":  [
                       "5",
                       "35",
@@ -35,8 +35,8 @@
                        "importance":  3,
                        "indicator":  "Exports YoY",
                        "period":  "Nov",
-                       "actual":  "",
-                       "forecast":  "",
+                       "actual":  "100.2%",
+                       "forecast":  "96.8%",
                        "previous":  "93.9%",
                        "type":  "preview"
                    },
@@ -50,10 +50,10 @@
                        "importance":  3,
                        "indicator":  "ISM Manufacturing PMI",
                        "period":  "Nov",
-                       "actual":  "",
-                       "forecast":  "55.2",
+                       "actual":  "55.4",
+                       "forecast":  "55.0",
                        "previous":  "55.5",
-                       "type":  "preview"
+                       "type":  "review"
                    },
                    {
                        "id":  "561213",
@@ -65,10 +65,10 @@
                        "importance":  3,
                        "indicator":  "JOLTS Job Openings",
                        "period":  "Oct",
-                       "actual":  "",
-                       "forecast":  "",
+                       "actual":  "7.739M",
+                       "forecast":  "7.440M",
                        "previous":  "7.523M",
-                       "type":  "preview"
+                       "type":  "review"
                    },
                    {
                        "id":  "561272",
