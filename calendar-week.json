@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-01T23:15:01Z",
-    "updatedKr":  "2026-12-02 08:15:01",
+    "updated":  "2026-12-02T03:20:08Z",
+    "updatedKr":  "2026-12-02 12:20:08",
     "countries":  [
                       "5",
                       "35",
@@ -189,7 +189,7 @@
                        "indicator":  "ADP Nonfarm Employment Change",
                        "period":  "Nov",
                        "actual":  "",
-                       "forecast":  "",
+                       "forecast":  "80K",
                        "previous":  "86K",
                        "type":  "preview"
                    },
