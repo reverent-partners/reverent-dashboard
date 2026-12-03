@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-03T22:00:34Z",
-    "updatedKr":  "2026-12-04 07:00:34",
+    "updated":  "2026-12-03T23:13:05Z",
+    "updatedKr":  "2026-12-04 08:13:05",
     "countries":  [
                       "5",
                       "35",
@@ -203,7 +203,7 @@
                        "importance":  3,
                        "indicator":  "ISM Services PMI",
                        "period":  "Nov",
-                       "actual":  "",
+                       "actual":  "55.8",
                        "forecast":  "54.5",
                        "previous":  "54.5",
                        "type":  "preview"
