@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-03T23:13:53Z",
-    "updatedKr":  "2026-12-04 08:13:53",
+    "updated":  "2026-12-04T07:47:49Z",
+    "updatedKr":  "2026-12-04 16:47:49",
     "source":  "data.go.kr #15101609 (관세청 품목별 수출입실적 GW)",
     "range":  "2025-2026",
     "ssd":  [
@@ -2145,6 +2145,16 @@
                     "weight":  null,
                     "unitPrice":  null,
                     "expDlrRaw":  5630000000,
+                    "impDlrRaw":  null,
+                    "impWgtRaw":  null,
+                    "prov":  true
+                },
+                {
+                    "month":  "2026-11",
+                    "value":  6850,
+                    "weight":  null,
+                    "unitPrice":  null,
+                    "expDlrRaw":  6850000000,
                     "impDlrRaw":  null,
                     "impWgtRaw":  null,
                     "prov":  true
@@ -4295,6 +4305,16 @@
                      "impDlrRaw":  null,
                      "impWgtRaw":  null,
                      "prov":  true
+                 },
+                 {
+                     "month":  "2026-11",
+                     "value":  3140,
+                     "weight":  null,
+                     "unitPrice":  null,
+                     "expDlrRaw":  3140000000,
+                     "impDlrRaw":  null,
+                     "impWgtRaw":  null,
+                     "prov":  true
                  }
              ],
     "dram":  [
@@ -6439,6 +6459,16 @@
                      "weight":  null,
                      "unitPrice":  null,
                      "expDlrRaw":  18000000000,
+                     "impDlrRaw":  null,
+                     "impWgtRaw":  null,
+                     "prov":  true
+                 },
+                 {
+                     "month":  "2026-11",
+                     "value":  21800,
+                     "weight":  null,
+                     "unitPrice":  null,
+                     "expDlrRaw":  21800000000,
                      "impDlrRaw":  null,
                      "impWgtRaw":  null,
                      "prov":  true
@@ -8589,7 +8619,17 @@
                     "impDlrRaw":  null,
                     "impWgtRaw":  null,
                     "prov":  true
+                },
+                {
+                    "month":  "2026-11",
+                    "value":  13970,
+                    "weight":  null,
+                    "unitPrice":  null,
+                    "expDlrRaw":  13970000000,
+                    "impDlrRaw":  null,
+                    "impWgtRaw":  null,
+                    "prov":  true
                 }
             ],
-    "provisionalMonth":  "2026-10"
+    "provisionalMonth":  "2026-11"
 }
