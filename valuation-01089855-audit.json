@@ -1,0 +1,39 @@
+﻿{
+    "company":  "Moms",
+    "corp_code":  "01089855",
+    "source":  "DART raw document",
+    "report_nm":  "연결감사보고서 (2025.12)",
+    "rcept_no":  "20260401001625",
+    "rcept_dt":  "20260401",
+    "fiscal_period":  "FY2025",
+    "unit":  "100M KRW",
+    "pnl":  {
+                "revenue":  4790,
+                "operating_income":  897,
+                "depreciation":  0,
+                "amortisation":  0,
+                "da_total":  0,
+                "ebitda":  897,
+                "net_income":  679
+            },
+    "equity_total":  738,
+    "liabilities":  849,
+    "assets":  1587,
+    "debt":  {
+                 "st_borrowings":  null,
+                 "current_lt_borrowings":  null,
+                 "lt_borrowings":  null,
+                 "bonds":  null,
+                 "current_lease":  0,
+                 "lease":  0
+             },
+    "cash":  {
+                 "cash_and_equivalents":  360,
+                 "st_financial_invest":  74
+             },
+    "derived":  {
+                    "total_debt":  0,
+                    "total_cash":  434,
+                    "net_debt":  -434
+                }
+}
