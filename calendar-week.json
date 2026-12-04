@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-03T23:13:52Z",
-    "updatedKr":  "2026-12-04 08:13:52",
+    "updated":  "2026-12-04T02:40:25Z",
+    "updatedKr":  "2026-12-04 11:40:25",
     "countries":  [
                       "5",
                       "35",
@@ -235,7 +235,7 @@
                        "indicator":  "Nonfarm Payrolls",
                        "period":  "Nov",
                        "actual":  "",
-                       "forecast":  "90K",
+                       "forecast":  "92K",
                        "previous":  "165K",
                        "type":  "preview",
                        "pinned":  true
