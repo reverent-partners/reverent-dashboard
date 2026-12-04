@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-04T07:47:49Z",
-    "updatedKr":  "2026-12-04 16:47:49",
+    "updated":  "2026-12-04T07:52:01Z",
+    "updatedKr":  "2026-12-04 16:52:01",
     "source":  "data.go.kr #15101609 (관세청 품목별 수출입실적 GW)",
     "range":  "2025-2026",
     "ssd":  [
@@ -2132,8 +2132,8 @@
                 {
                     "month":  "2026-09",
                     "value":  6770,
-                    "weight":  null,
-                    "unitPrice":  null,
+                    "weight":  252532,
+                    "unitPrice":  26808.49,
                     "expDlrRaw":  6770000000,
                     "impDlrRaw":  null,
                     "impWgtRaw":  null,
@@ -2142,8 +2142,8 @@
                 {
                     "month":  "2026-10",
                     "value":  5630,
-                    "weight":  null,
-                    "unitPrice":  null,
+                    "weight":  246237,
+                    "unitPrice":  22864.16,
                     "expDlrRaw":  5630000000,
                     "impDlrRaw":  null,
                     "impWgtRaw":  null,
@@ -4299,8 +4299,8 @@
                  {
                      "month":  "2026-10",
                      "value":  2970,
-                     "weight":  null,
-                     "unitPrice":  null,
+                     "weight":  29885,
+                     "unitPrice":  99379.58,
                      "expDlrRaw":  2970000000,
                      "impDlrRaw":  null,
                      "impWgtRaw":  null,
@@ -6456,8 +6456,8 @@
                  {
                      "month":  "2026-10",
                      "value":  18000,
-                     "weight":  null,
-                     "unitPrice":  null,
+                     "weight":  225279,
+                     "unitPrice":  79901.09,
                      "expDlrRaw":  18000000000,
                      "impDlrRaw":  null,
                      "impWgtRaw":  null,
@@ -8613,8 +8613,8 @@
                 {
                     "month":  "2026-10",
                     "value":  12260,
-                    "weight":  null,
-                    "unitPrice":  null,
+                    "weight":  127764,
+                    "unitPrice":  95958.34,
                     "expDlrRaw":  12260000000,
                     "impDlrRaw":  null,
                     "impWgtRaw":  null,
