@@ -56,6 +56,11 @@ $FOMC = @(
     @{ date = '2027-01-27'; time = '01:00PM ET' }
     @{ date = '2027-03-17'; time = '02:00PM ET' }
     @{ date = '2027-04-28'; time = '02:00PM ET' }
+    @{ date = '2027-06-16'; time = '02:00PM ET' }
+    @{ date = '2027-07-28'; time = '02:00PM ET' }
+    @{ date = '2027-09-22'; time = '02:00PM ET' }
+    @{ date = '2027-11-03'; time = '02:00PM ET' }
+    @{ date = '2027-12-15'; time = '02:00PM ET' }
 )
 
 # Drop meetings that have already happened. A past meeting still in the chain
@@ -212,11 +217,12 @@ if ($series.Count -eq 0) { Say "FATAL: no futures data, leaving fedwatch.json un
 
 # Price accessor at an offset from the latest bar (0 = latest, 1 = prev day, 5 = ~prev week)
 function New-PriceAt { param([int]$Back)
+    $s = $script:series
     return {
         param($y, $mo)
         $k = "{0}-{1:00}" -f $y, $mo
-        if (-not $series.ContainsKey($k)) { return $null }
-        $b = $series[$k].bars
+        if (-not $s -or -not $s.ContainsKey($k)) { return $null }
+        $b = $s[$k].bars
         $i = $b.Count - 1 - $Back
         if ($i -lt 0) { return $null }
         return $b[$i].close
