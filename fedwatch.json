@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-07T00:01:36Z",
-    "updatedKr":  "2026-12-07 09:01:36",
+    "updated":  "2026-12-07T00:04:34Z",
+    "updatedKr":  "2026-12-07 09:04:34",
     "source":  "CME 30-Day Fed Funds Futures (Yahoo ZQ) + NY Fed EFFR - CME FedWatch methodology",
     "effr":  3.89,
     "targetFrom":  3.75,
@@ -187,8 +187,8 @@
                          "date":  "Jul 28, 2027",
                          "iso":  "2027-07-28",
                          "meetingTime":  "Jul 28, 2027 02:00PM ET",
-                         "futurePrice":  95.34,
-                         "impliedRate":  4.66,
+                         "futurePrice":  95.335,
+                         "impliedRate":  4.665,
                          "hikeProb":  0,
                          "probabilities":  [
                                                {
