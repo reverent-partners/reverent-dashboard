@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "updated":  "2026-12-07T01:35:48Z",
+    "updated":  "2026-12-07T01:35:53Z",
     "entries":  {
                     "ipo-mcap-420610":  1020,
                     "macro-notes-2026-07-24":  {
@@ -12,6 +12,7 @@
                                                },
                     "ipo-mcap-179880":  1547,
                     "ipo-mcap-487580":  2000,
+                    "ipo-mcap-952509":  5933,
                     "rp::valuation::2026-10-09::an9xbv":  {
                                                               "values":  {
                                                                              "매출액":  "507",
@@ -122,23 +123,27 @@
                                                               "weekDate":  "2026-06-26",
                                                               "headline":  "프리미어파트너스, 자동차부품사 두올 9년 만에 회수"
                                                           },
-                    "rp::valuation::2026-07-03::vcq3tc":  {
+                    "rp::valuation::2026-06-19::81u2p8":  {
                                                               "values":  {
-                                                                             "매출액":  "1,259",
-                                                                             "영업이익":  "-1,553",
-                                                                             "감가상각비(D\u0026A)":  "65",
-                                                                             "당기순이익":  "-1,513",
-                                                                             "자본총계":  "5,005",
-                                                                             "유동리스부채":  "10",
-                                                                             "리스부채":  "16",
-                                                                             "현금및현금성자산":  "635",
-                                                                             "Deal Value":  "5,000",
-                                                                             "% Stake":  "8.4",
-                                                                             "시가총액":  "49495"
+                                                                             "매출액":  "2443",
+                                                                             "영업이익":  "317",
+                                                                             "감가상각비(D\u0026A)":  "122",
+                                                                             "당기순이익":  "236",
+                                                                             "자본총계":  "1749",
+                                                                             "단기차입금":  "894",
+                                                                             "유동성장기차입금":  "49",
+                                                                             "유동리스부채":  "5.6",
+                                                                             "장기차입금":  "34",
+                                                                             "리스부채":  "8",
+                                                                             "현금및현금성자산":  "402",
+                                                                             "단기금융상품":  "36",
+                                                                             "Deal Value":  "5610",
+                                                                             "% Stake":  "51",
+                                                                             "시가총액":  "11000"
                                                                          },
-                                                              "savedAt":  "2026. 7. 5. 15시 36분 29초",
-                                                              "weekDate":  "2026-07-03",
-                                                              "headline":  "리가켐바이오, 국민성장펀드서 5,000억 조달…정책펀드 첫 상장사 직접투자"
+                                                              "savedAt":  "2026. 6. 21. (중복 유동성장기부채 제거)",
+                                                              "weekDate":  "2026-06-19",
+                                                              "headline":  "IMM PE, 대웅그룹 계열 시지바이오 약 1.1조 인수…경영권 51% 5,610억 SPA 임박"
                                                           },
                     "rp::valuation::2026-05-29::i13h7g":  {
                                                               "values":  {
@@ -277,7 +282,6 @@
                                                               "weekDate":  "2026-05-22",
                                                               "headline":  "토리든 매각 장기화…LG생건 이탈에 \u00271조 몸값\u0027 시험대"
                                                           },
-                    "ipo-mcap-498150":  1004,
                     "ipo-mcap-266690":  2756,
                     "macro-notes-2026-11-27--a1icsp8k":  {
                                                              "id":  "mx1v5f7ortirg1",
@@ -361,28 +365,25 @@
                                                                          },
                                                               "savedAt":  "2026. 5. 15. 17시 59분 1초"
                                                           },
-                    "ipo-mcap-365660":  1335,
-                    "rp::valuation::2026-12-04::26vwci":  {
+                    "rp::valuation::2026-05-22::2atmus":  {
                                                               "values":  {
-                                                                             "매출액":  "4,790",
-                                                                             "영업이익":  "897",
-                                                                             "감가상각비(D\u0026A)":  "134",
-                                                                             "EBITDA":  "1,031",
-                                                                             "당기순이익":  "679",
-                                                                             "자본총계":  "738",
+                                                                             "매출액":  "1,340",
+                                                                             "영업이익":  "121",
+                                                                             "감가상각비(D\u0026A)":  "20",
+                                                                             "당기순이익":  "96",
                                                                              "단기차입금":  "0",
                                                                              "유동성장기차입금":  "0",
-                                                                             "유동리스부채":  "67",
+                                                                             "유동리스부채":  "1",
                                                                              "장기차입금":  "0",
-                                                                             "리스부채":  "151",
-                                                                             "현금및현금성자산":  "360",
-                                                                             "단기금융상품":  "74",
-                                                                             "Deal Value":  "1000",
-                                                                             "% Stake":  "100"
+                                                                             "리스부채":  "1",
+                                                                             "현금및현금성자산":  "219",
+                                                                             "단기금융상품":  "200",
+                                                                             "Deal Value":  "1,708",
+                                                                             "% Stake":  "90"
                                                                          },
-                                                              "savedAt":  "2026. 12. 7. 10시 35분 47초",
-                                                              "weekDate":  "2026-12-04",
-                                                              "headline":  "KLN파트너스, 맘스터치 매각 본실사 진행 — 이달 본입찰, 기업가치 1조원 안팎 거론"
+                                                              "savedAt":  "2026. 5. 25. 16시 30분 6초",
+                                                              "weekDate":  "2026-05-22",
+                                                              "headline":  "\u00271700억 베팅\u0027 릴슨PE, 롯데에코월 인수 SPA 체결"
                                                           },
                     "ipo-mcap-486510":  2000,
                     "rp::valuation::2026-07-24::1jbu6q":  {
@@ -581,7 +582,24 @@
                                                               "weekDate":  "2026-06-19",
                                                               "headline":  "의료기기社 \u0027바임(Baim)\u0027 매각 추진…골드만삭스 주관, 기업가치 약 2조"
                                                           },
-                    "capmkt-comment-index":  "코스피는 외국인 5거래일 약 7조원 순매수에 7거래일 연속 올라 5,646p까지 반등했으나, 금요일 OpenAI 매출 정체 보도에 -5.0%(5,241p, 매도 사이드카) 급락.\n미 증시는 OpenAI 수익성 우려·엔비디아 10-Q 제출 연기·고용 쇼크에 금요일 나스닥 -2.4%, 필라델피아 반도체 -6.4%.\nAI·반도체·네오클라우드 매도 속 제약·필수소비재 등 방어주와 사이버보안 테마로 순환매.",
+                    "rp::valuation::2026-07-03::vcq3tc":  {
+                                                              "values":  {
+                                                                             "매출액":  "1,259",
+                                                                             "영업이익":  "-1,553",
+                                                                             "감가상각비(D\u0026A)":  "65",
+                                                                             "당기순이익":  "-1,513",
+                                                                             "자본총계":  "5,005",
+                                                                             "유동리스부채":  "10",
+                                                                             "리스부채":  "16",
+                                                                             "현금및현금성자산":  "635",
+                                                                             "Deal Value":  "5,000",
+                                                                             "% Stake":  "8.4",
+                                                                             "시가총액":  "49495"
+                                                                         },
+                                                              "savedAt":  "2026. 7. 5. 15시 36분 29초",
+                                                              "weekDate":  "2026-07-03",
+                                                              "headline":  "리가켐바이오, 국민성장펀드서 5,000억 조달…정책펀드 첫 상장사 직접투자"
+                                                          },
                     "ipo-mcap-0156T0":  1669,
                     "rp::valuation::2026-10-30::a6ljsf":  {
                                                               "values":  {
@@ -716,26 +734,6 @@
                                                               "weekDate":  "2026-09-18",
                                                               "headline":  "딥엑스, 3,500억 프리IPO 내달 마무리 — 밸류 2.85조, 신한금융 앵커"
                                                           },
-                    "rp::valuation::2026-05-22::2atmus":  {
-                                                              "values":  {
-                                                                             "매출액":  "1,340",
-                                                                             "영업이익":  "121",
-                                                                             "감가상각비(D\u0026A)":  "20",
-                                                                             "당기순이익":  "96",
-                                                                             "단기차입금":  "0",
-                                                                             "유동성장기차입금":  "0",
-                                                                             "유동리스부채":  "1",
-                                                                             "장기차입금":  "0",
-                                                                             "리스부채":  "1",
-                                                                             "현금및현금성자산":  "219",
-                                                                             "단기금융상품":  "200",
-                                                                             "Deal Value":  "1,708",
-                                                                             "% Stake":  "90"
-                                                                         },
-                                                              "savedAt":  "2026. 5. 25. 16시 30분 6초",
-                                                              "weekDate":  "2026-05-22",
-                                                              "headline":  "\u00271700억 베팅\u0027 릴슨PE, 롯데에코월 인수 SPA 체결"
-                                                          },
                     "ipo-mcap-386380":  1875,
                     "ipo-mcap-282620":  1660,
                     "macro-notes-2026-05-15":  [
@@ -819,28 +817,7 @@
                                                               "weekDate":  "2026-06-12",
                                                               "headline":  "로아앤코(미래산업), 코스닥 알로이스 경영권 36.8% 인수…백기사서 최대주주로"
                                                           },
-                    "rp::valuation::2026-06-05::9jpzom":  {
-                                                              "values":  {
-                                                                             "매출액":  "2,852",
-                                                                             "영업이익":  "811",
-                                                                             "감가상각비(D\u0026A)":  "680",
-                                                                             "EBITDA":  "1,491",
-                                                                             "당기순이익":  "337",
-                                                                             "단기차입금":  "300",
-                                                                             "유동성장기차입금":  "1,846",
-                                                                             "유동리스부채":  "520",
-                                                                             "장기차입금":  "5,918",
-                                                                             "리스부채":  "1,009",
-                                                                             "현금및현금성자산":  "765",
-                                                                             "단기금융상품":  "20",
-                                                                             "Deal Value":  "15,000",
-                                                                             "% Stake":  "100",
-                                                                             "시가총액":  "0"
-                                                                         },
-                                                              "savedAt":  "2026. 6. 7. 14시 20분 39초",
-                                                              "weekDate":  "2026-06-05",
-                                                              "headline":  "MBK, 골프존카운티 LOI 접수 마감 — EV 약 1.5조·EBITDA 1,500억"
-                                                          },
+                    "ipo-mcap-495910":  1725,
                     "rp::valuation::2026-10-02::i8db9e":  {
                                                               "values":  {
                                                                              "매출액":  "507",
@@ -862,6 +839,7 @@
                                                               "weekDate":  "2026-10-02",
                                                               "headline":  "어펄마캐피탈, 아이웨어 \u0027블루엘리펀트\u0027에 기업가치 4,000억원으로 750억원 투자"
                                                           },
+                    "ipo-mcap-0035S0":  1849,
                     "rp::valuation::2026-09-23::tsm1qh":  {
                                                               "values":  {
                                                                              "매출액":  "9,183",
@@ -974,6 +952,21 @@
                                                               "weekDate":  "2026-10-02",
                                                               "headline":  "범LG家 구미현, 의류 ODM 상장사 \u0027씨싸이트\u0027 지분 74.94%를 504억원에 인수"
                                                           },
+                    "rp::valuation::2026-06-12::bjvuyz":  {
+                                                              "values":  {
+                                                                             "매출액":  "29,641",
+                                                                             "영업이익":  "3,291",
+                                                                             "당기순이익":  "1,272",
+                                                                             "자본총계":  "15,471",
+                                                                             "현금및현금성자산":  "2,282",
+                                                                             "Deal Value":  "17,800",
+                                                                             "% Stake":  "56.2",
+                                                                             "시가총액":  "11,111"
+                                                                         },
+                                                              "savedAt":  "2026. 6. 12. 17시 43분 23초",
+                                                              "weekDate":  "2026-06-12",
+                                                              "headline":  "한국앤컴퍼니, 롯데렌탈 인수 검토 본격화…Affinity案 1.78조 벤치마크"
+                                                          },
                     "rp::valuation::2026-05-29::rwnib8":  {
                                                               "values":  {
                                                                              "매출액":  "142",
@@ -1019,28 +1012,6 @@
                                                              "comment":  "삼성전자 3Q 배당(삼성화재 ~4,500억·삼성생명 ~2.55조)을 재원으로, 삼성화재는 Canopius 추가 ~50%p(~2.5조, 40%→80~90%), 삼성생명은 PFG ~15% 블록매수(5~6조, 최대주주)를 인수하는 구조.",
                                                              "createdAt":  1788679040969
                                                          },
-                    "rp::valuation::2026-10-02::op0uc6":  {
-                                                              "values":  {
-                                                                             "매출액":  "1,647",
-                                                                             "영업이익":  "0",
-                                                                             "감가상각비(D\u0026A)":  "41",
-                                                                             "당기순이익":  "8",
-                                                                             "자본총계":  "555",
-                                                                             "단기차입금":  "240",
-                                                                             "유동성장기차입금":  "0",
-                                                                             "유동리스부채":  "16",
-                                                                             "장기차입금":  "0",
-                                                                             "리스부채":  "5",
-                                                                             "현금및현금성자산":  "277",
-                                                                             "단기금융상품":  "46",
-                                                                             "Deal Value":  "504",
-                                                                             "% Stake":  "74.94",
-                                                                             "시가총액":  "394"
-                                                                         },
-                                                              "savedAt":  "2026. 10. 5. 11시 27분 13초",
-                                                              "weekDate":  "2026-10-02",
-                                                              "headline":  "범LG家 구미현, 의류 ODM 상장사 \u0027씨싸이트\u0027 지분 74.94%를 504억원에 인수"
-                                                          },
                     "rp::valuation::2026-10-02::ucnmg0":  {
                                                               "values":  {
                                                                              "매출액":  "9,183",
@@ -1058,6 +1029,7 @@
                                                               "weekDate":  "2026-10-02",
                                                               "headline":  "한화생명·센트로이드PE, EQT로부터 애큐온캐피탈·저축은행 약 9,000억원 인수 SPA"
                                                           },
+                    "capmkt-comment-index":  "코스피는 외국인 5거래일 약 7조원 순매수에 7거래일 연속 올라 5,646p까지 반등했으나, 금요일 OpenAI 매출 정체 보도에 -5.0%(5,241p, 매도 사이드카) 급락.\n미 증시는 OpenAI 수익성 우려·엔비디아 10-Q 제출 연기·고용 쇼크에 금요일 나스닥 -2.4%, 필라델피아 반도체 -6.4%.\nAI·반도체·네오클라우드 매도 속 제약·필수소비재 등 방어주와 사이버보안 테마로 순환매.",
                     "dashboard-macro-comment-time":  "12-06 14:22",
                     "rp::valuation::2026-07-10::hb2lak":  {
                                                               "values":  {
@@ -1418,23 +1390,6 @@
                                                              "image":  "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTgwIDMzMCIgd2lkdGg9IjExODAiIGhlaWdodD0iMzMwIiBmb250LWZhbWlseT0iJ01hbGd1biBHb3RoaWMnLCdBcHBsZSBTRCBHb3RoaWMgTmVvJyxzYW5zLXNlcmlmIj4KICA8cmVjdCB3aWR0aD0iMTE4MCIgaGVpZ2h0PSIzMzAiIGZpbGw9IiNmZmZmZmYiLz4KCiAgPCEtLSDilIDilIAgTEVGVCBQQU5FTCDilIDilIAgLS0+CiAgPHRleHQgeD0iMjQiIHk9IjM0IiBmb250LXNpemU9IjIxIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWExYTFhIj5TS+2FlOugiOy9pCDquLDsl4Ug6rWs7KGwIOyerO2OuCDrgrTsmqk8L3RleHQ+CiAgPHJlY3QgeD0iMjQiIHk9IjQ0IiB3aWR0aD0iNTMwIiBoZWlnaHQ9IjMiIGZpbGw9IiMxYTFhMWEiLz4KCiAgPCEtLSBTS1QgYm94IC0tPgogIDxyZWN0IHg9IjE1MCIgeT0iNjQiIHdpZHRoPSIyODAiIGhlaWdodD0iNDIiIGZpbGw9IiNkNjMwM2EiLz4KICA8dGV4dCB4PSIyOTAiIHk9IjkyIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TS+2FlOugiOy9pDwvdGV4dD4KCiAgPCEtLSBjb25uZWN0b3JzIC0tPgogIDxwYXRoIGQ9Ik0yOTAgMTA2IEwyOTAgMTMwIE0xMzAgMTMwIEw0NTAgMTMwIE0xMzAgMTMwIEwxMzAgMTU4IE00NTAgMTMwIEw0NTAgMTU4IiBzdHJva2U9IiM3YTdhN2EiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIvPgogIDx0ZXh0IHg9IjEyMiIgeT0iMTUwIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWExYTFhIiB0ZXh0LWFuY2hvcj0iZW5kIj4xMDAlPC90ZXh0PgogIDx0ZXh0IHg9IjQ1OCIgeT0iMTUwIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWExYTFhIj41MSU8L3RleHQ+CgogIDwhLS0gU0vruIzroZzrk5zrsLTrk5wgLS0+CiAgPHJlY3QgeD0iMzAiIHk9IjE1OCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Q2MzAzYSIvPgogIDx0ZXh0IHg9IjEzMCIgeT0iMTgzIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TS+u4jOuhnOuTnOuwtOuTnCjsobTsho3tmozsgqwpPC90ZXh0PgogIDxyZWN0IHg9IjMwIiB5PSIxOTYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMzQiIGZpbGw9IiM4ZjIwMTgiLz4KICA8dGV4dCB4PSIxMzAiIHk9IjIyMSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MC44NDwvdGV4dD4KICA8dGV4dCB4PSIxMzAiIHk9IjI1MiIgZm9udC1zaXplPSIxMy41IiBmaWxsPSIjMWExYTFhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7snKDshKDCt+uvuOuUlOyWtMK37JeU7YSw7ZSE65287J207KaIPC90ZXh0PgogIDx0ZXh0IHg9IjEzMCIgeT0iMjcwIiBmb250LXNpemU9IjEzLjUiIGZpbGw9IiMxYTFhMWEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuyCrOyXhSDtmIHsi6A8L3RleHQ+CgogIDwhLS0g67aE7ZWg67mE7JyoIC0tPgogIDx0ZXh0IHg9IjI5MCIgeT0iMjIxIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkNjMwM2EiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuu2hO2VoOu5hOycqDwvdGV4dD4KCiAgPCEtLSBTS+2YuOudvOydtOymjCAtLT4KICA8cmVjdCB4PSIzNTAiIHk9IjE1OCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Q2MzAzYSIvPgogIDx0ZXh0IHg9IjQ1MCIgeT0iMTgzIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TS+2YuOudvOydtOymjCjsi6DshKTtmozsgqwpPC90ZXh0PgogIDxyZWN0IHg9IjM1MCIgeT0iMTk2IiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjOGYyMDE4Ii8+CiAgPHRleHQgeD0iNDUwIiB5PSIyMjEiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAuMTY8L3RleHQ+CiAgPHRleHQgeD0iNDUwIiB5PSIyNTIiIGZvbnQtc2l6ZT0iMTMuNSIgZmlsbD0iIzFhMWExYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+642w7J207YSw7IS87YSwIOuwjzwvdGV4dD4KICA8dGV4dCB4PSI0NTAiIHk9IjI3MCIgZm9udC1zaXplPSIxMy41IiBmaWxsPSIjMWExYTFhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7tlbTsoIDsvIDsnbTruJQg7IKs7JeFIO2ZleyepTwvdGV4dD4KCiAgPCEtLSBkaXZpZGVyIC0tPgogIDxsaW5lIHgxPSI2MDAiIHkxPSIyMCIgeDI9IjYwMCIgeTI9IjMwMCIgc3Ryb2tlPSIjZGNkY2RjIiBzdHJva2Utd2lkdGg9IjIiLz4KCiAgPCEtLSDilIDilIAgUklHSFQgUEFORUwg4pSA4pSAIC0tPgogIDx0ZXh0IHg9IjYyOCIgeT0iMzQiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxYTFhMWEiPkFJIOuNsOydtO2EsOyEvO2EsCDsgqzsl4Ug7J6s7KCV67mE7ZWY64qUIFNL7YWU66CI7L2kPC90ZXh0PgogIDxyZWN0IHg9IjYyOCIgeT0iNDQiIHdpZHRoPSI1MjgiIGhlaWdodD0iMyIgZmlsbD0iIzFhMWExYSIvPgoKICA8dGV4dCB4PSI2NjAiIHk9IjcwIiBmb250LXNpemU9IjE0IiBmaWxsPSIjNjY2NjY2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7rspXsnbg8L3RleHQ+CiAgPHRleHQgeD0iNzkwIiB5PSI3MCIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzY2NjY2NiI+7Jet7ZWgPC90ZXh0PgogIDx0ZXh0IHg9IjExNDgiIHk9IjcwIiBmb250LXNpemU9IjE0IiBmaWxsPSIjNjY2NjY2IiB0ZXh0LWFuY2hvcj0iZW5kIj7sp4DrtoQg6rWs7KGwKCUpPC90ZXh0PgogIDxsaW5lIHgxPSI2MjgiIHkxPSI4MCIgeDI9IjExNTYiIHkyPSI4MCIgc3Ryb2tlPSIjY2NjY2NjIiBzdHJva2Utd2lkdGg9IjEiLz4KCiAgPCEtLSByb3cgMSAtLT4KICA8cmVjdCB4PSI2MjgiIHk9IjkwIiB3aWR0aD0iMTI2IiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZTg2MjJhIi8+CiAgPHRleHQgeD0iNjkxIiB5PSIxMTgiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNL7YWU66CI7L2kPC90ZXh0PgogIDx0ZXh0IHg9Ijc5MCIgeT0iMTE4IiBmb250LXNpemU9IjE1IiBmaWxsPSIjMWExYTFhIj5BSSDrjbDsnbTthLDshLzthLAg7IKs7JeFIOy0neq0hDwvdGV4dD4KICA8bGluZSB4MT0iNjI4IiB5MT0iMTQyIiB4Mj0iMTE1NiIgeTI9IjE0MiIgc3Ryb2tlPSIjZTBlMGUwIiBzdHJva2Utd2lkdGg9IjEiLz4KCiAgPCEtLSByb3cgMiAtLT4KICA8cmVjdCB4PSI2MjgiIHk9IjE1MiIgd2lkdGg9IjEyNiIgaGVpZ2h0PSI0NCIgZmlsbD0iI2U4NjIyYSIvPgogIDx0ZXh0IHg9IjY5MSIgeT0iMTgwIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TS+2VmOydtO2NvDwvdGV4dD4KICA8dGV4dCB4PSI3OTAiIHk9IjE3MiIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzFhMWExYSI+7Iug6recIEFJIOuNsOydtO2EsOyEvO2EsDwvdGV4dD4KICA8dGV4dCB4PSI3OTAiIHk9IjE5MiIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzFhMWExYSI+7IKs7JeFIOqwnOuwnMK37KGw7ISxPC90ZXh0PgogIDx0ZXh0IHg9IjEwNTAiIHk9IjE4MCIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjMWExYTFhIj5TS+2FlOugiOy9pDwvdGV4dD4KICA8dGV4dCB4PSIxMTIyIiB5PSIxODAiIGZvbnQtc2l6ZT0iMTQuNSIgZmlsbD0iIzk5OTk5OSI+wrfCt8K3wrfCtzwvdGV4dD4KICA8dGV4dCB4PSIxMTU2IiB5PSIxODAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxYTFhMWEiIHRleHQtYW5jaG9yPSJlbmQiPjEwMDwvdGV4dD4KICA8bGluZSB4MT0iNjI4IiB5MT0iMjA2IiB4Mj0iMTE1NiIgeTI9IjIwNiIgc3Ryb2tlPSIjZTBlMGUwIiBzdHJva2Utd2lkdGg9IjEiLz4KCiAgPCEtLSByb3cgMyAtLT4KICA8cmVjdCB4PSI2MjgiIHk9IjIxNiIgd2lkdGg9IjEyNiIgaGVpZ2h0PSI3MCIgZmlsbD0iI2U4NjIyYSIvPgogIDx0ZXh0IHg9IjY5MSIgeT0iMjU3IiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TS+2YuOudvOydtOymjDwvdGV4dD4KICA8dGV4dCB4PSI3OTAiIHk9IjI0MCIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzFhMWExYSI+6riw7KG0IEFJIOuNsOydtO2EsOyEvO2EsDwvdGV4dD4KICA8dGV4dCB4PSI3OTAiIHk9IjI2MCIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzFhMWExYSI+7Jq07JiBwrftmZXsnqU8L3RleHQ+CiAgPHRleHQgeD0iMTAzMiIgeT0iMjM0IiBmb250LXNpemU9IjE0LjUiIGZpbGw9IiMxYTFhMWEiPlNL7YWU66CI7L2kPC90ZXh0PgogIDx0ZXh0IHg9IjExMDQiIHk9IjIzNCIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjOTk5OTk5Ij7Ct8K3wrfCt8K3PC90ZXh0PgogIDx0ZXh0IHg9IjExNTYiIHk9IjIzNCIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFhMWExYSIgdGV4dC1hbmNob3I9ImVuZCI+NTE8L3RleHQ+CiAgPHRleHQgeD0iMTAzMiIgeT0iMjU4IiBmb250LXNpemU9IjE0LjUiIGZpbGw9IiMxYTFhMWEiPktLUjwvdGV4dD4KICA8dGV4dCB4PSIxMDc0IiB5PSIyNTgiIGZvbnQtc2l6ZT0iMTQuNSIgZmlsbD0iIzk5OTk5OSI+wrfCt8K3wrfCt8K3wrfCt8K3wrc8L3RleHQ+CiAgPHRleHQgeD0iMTE1NiIgeT0iMjU4IiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWExYTFhIiB0ZXh0LWFuY2hvcj0iZW5kIj4yOTwvdGV4dD4KICA8dGV4dCB4PSIxMDMyIiB5PSIyODIiIGZvbnQtc2l6ZT0iMTQuNSIgZmlsbD0iIzFhMWExYSI+SU1N7Luo7IaM7Iuc7JeEPC90ZXh0PgogIDx0ZXh0IHg9IjExMzAiIHk9IjI4MiIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjOTk5OTk5Ij7Ct8K3PC90ZXh0PgogIDx0ZXh0IHg9IjExNTYiIHk9IjI4MiIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFhMWExYSIgdGV4dC1hbmNob3I9ImVuZCI+MjA8L3RleHQ+CiAgPGxpbmUgeDE9IjYyOCIgeTE9IjI5NiIgeDI9IjExNTYiIHkyPSIyOTYiIHN0cm9rZT0iI2NjY2NjYyIgc3Ryb2tlLXdpZHRoPSIxIi8+CgogIDx0ZXh0IHg9IjI0IiB5PSIzMTgiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM5OTk5OTkiPuyerOq1rOyEsSDrj4TtlbQg4oCUIOybkCDquLDsgqwg6re4656Y7ZS9KO2VnOq1reqyveygnCkg6riw7KSAIMK3IDIwMjYuMDguMjg8L3RleHQ+Cjwvc3ZnPgo="
                                                          },
                     "ipo-mcap-439270":  1967,
-                    "rp::valuation::2026-07-17::srvhk4":  {
-                                                              "values":  {
-                                                                             "매출액":  "114",
-                                                                             "영업이익":  "4.8",
-                                                                             "감가상각비(D\u0026A)":  "5.5",
-                                                                             "당기순이익":  "7.3",
-                                                                             "자본총계":  "184",
-                                                                             "유동리스부채":  "0.15",
-                                                                             "리스부채":  "0.18",
-                                                                             "현금및현금성자산":  "87",
-                                                                             "Deal Value":  "207",
-                                                                             "% Stake":  "100"
-                                                                         },
-                                                              "savedAt":  "2026. 7. 19. 16시 46분 17초",
-                                                              "weekDate":  "2026-07-17",
-                                                              "headline":  "하일랜드EP, 태경코엠 잔여 31.19% 태경산업 매각…6년 회수·1,130억 펀드 청산"
-                                                          },
                     "capmkt-comment-time-index":  "26. 12. 06. 14:22",
                     "rp::valuation::2026-05-15::fh8pl2":  {
                                                               "values":  {
@@ -1488,6 +1443,28 @@
                                                               "savedAt":  "2026. 9. 13. 16시 4분 34초",
                                                               "weekDate":  "2026-09-11",
                                                               "headline":  "웰투시, 에스아이플렉스 5,000억 리캡 추진 — 인수 1년여 만에 자본재구성"
+                                                          },
+                    "rp::valuation::2026-12-04::26vwci":  {
+                                                              "values":  {
+                                                                             "매출액":  "4,790",
+                                                                             "영업이익":  "897",
+                                                                             "감가상각비(D\u0026A)":  "134",
+                                                                             "EBITDA":  "1,031",
+                                                                             "당기순이익":  "679",
+                                                                             "자본총계":  "738",
+                                                                             "단기차입금":  "0",
+                                                                             "유동성장기차입금":  "0",
+                                                                             "유동리스부채":  "67",
+                                                                             "장기차입금":  "0",
+                                                                             "리스부채":  "151",
+                                                                             "현금및현금성자산":  "360",
+                                                                             "단기금융상품":  "74",
+                                                                             "Deal Value":  "10000",
+                                                                             "% Stake":  "100"
+                                                                         },
+                                                              "savedAt":  "2026. 12. 7. 10시 35분 49초",
+                                                              "weekDate":  "2026-12-04",
+                                                              "headline":  "KLN파트너스, 맘스터치 매각 본실사 진행 — 이달 본입찰, 기업가치 1조원 안팎 거론"
                                                           },
                     "ipo-mcap-477850":  2748,
                     "macro-notes-2026-09-23--a1g8srmg":  {
@@ -1740,7 +1717,28 @@
                                                        "createdAt":  1779691299268
                                                    }
                                                ],
-                    "ipo-mcap-952509":  5933,
+                    "rp::valuation::2026-06-05::9jpzom":  {
+                                                              "values":  {
+                                                                             "매출액":  "2,852",
+                                                                             "영업이익":  "811",
+                                                                             "감가상각비(D\u0026A)":  "680",
+                                                                             "EBITDA":  "1,491",
+                                                                             "당기순이익":  "337",
+                                                                             "단기차입금":  "300",
+                                                                             "유동성장기차입금":  "1,846",
+                                                                             "유동리스부채":  "520",
+                                                                             "장기차입금":  "5,918",
+                                                                             "리스부채":  "1,009",
+                                                                             "현금및현금성자산":  "765",
+                                                                             "단기금융상품":  "20",
+                                                                             "Deal Value":  "15,000",
+                                                                             "% Stake":  "100",
+                                                                             "시가총액":  "0"
+                                                                         },
+                                                              "savedAt":  "2026. 6. 7. 14시 20분 39초",
+                                                              "weekDate":  "2026-06-05",
+                                                              "headline":  "MBK, 골프존카운티 LOI 접수 마감 — EV 약 1.5조·EBITDA 1,500억"
+                                                          },
                     "rp::valuation::2026-08-07::92wlfe":  {
                                                               "values":  {
                                                                              "매출액":  "2,401",
@@ -1789,7 +1787,7 @@
                                                           },
                     "ipo-mcap-475040":  6687,
                     "macro-comment-2026-05-15-time":  "05-18 15:03",
-                    "ipo-mcap-0035S0":  1849,
+                    "ipo-mcap-498150":  1004,
                     "ipo-mcap-0155E0":  1345,
                     "rp::valuation::2026-07-10::eveh09":  {
                                                               "values":  {
@@ -1829,27 +1827,22 @@
                                                               "weekDate":  "2026-07-03",
                                                               "headline":  "헬리오스PE, 서울전선 인수용 1,460억 코인베펀드 결성"
                                                           },
-                    "rp::valuation::2026-06-19::81u2p8":  {
+                    "rp::valuation::2026-07-17::srvhk4":  {
                                                               "values":  {
-                                                                             "매출액":  "2443",
-                                                                             "영업이익":  "317",
-                                                                             "감가상각비(D\u0026A)":  "122",
-                                                                             "당기순이익":  "236",
-                                                                             "자본총계":  "1749",
-                                                                             "단기차입금":  "894",
-                                                                             "유동성장기차입금":  "49",
-                                                                             "유동리스부채":  "5.6",
-                                                                             "장기차입금":  "34",
-                                                                             "리스부채":  "8",
-                                                                             "현금및현금성자산":  "402",
-                                                                             "단기금융상품":  "36",
-                                                                             "Deal Value":  "5610",
-                                                                             "% Stake":  "51",
-                                                                             "시가총액":  "11000"
+                                                                             "매출액":  "114",
+                                                                             "영업이익":  "4.8",
+                                                                             "감가상각비(D\u0026A)":  "5.5",
+                                                                             "당기순이익":  "7.3",
+                                                                             "자본총계":  "184",
+                                                                             "유동리스부채":  "0.15",
+                                                                             "리스부채":  "0.18",
+                                                                             "현금및현금성자산":  "87",
+                                                                             "Deal Value":  "207",
+                                                                             "% Stake":  "100"
                                                                          },
-                                                              "savedAt":  "2026. 6. 21. (중복 유동성장기부채 제거)",
-                                                              "weekDate":  "2026-06-19",
-                                                              "headline":  "IMM PE, 대웅그룹 계열 시지바이오 약 1.1조 인수…경영권 51% 5,610억 SPA 임박"
+                                                              "savedAt":  "2026. 7. 19. 16시 46분 17초",
+                                                              "weekDate":  "2026-07-17",
+                                                              "headline":  "하일랜드EP, 태경코엠 잔여 31.19% 태경산업 매각…6년 회수·1,130억 펀드 청산"
                                                           },
                     "macro-notes-2026-11-13--ario1ni":  [
                                                             {
@@ -1861,21 +1854,28 @@
                                                                 "updatedAt":  1794554194820
                                                             }
                                                         ],
-                    "ipo-mcap-495910":  1725,
-                    "rp::valuation::2026-06-12::bjvuyz":  {
+                    "ipo-mcap-365660":  1335,
+                    "rp::valuation::2026-10-02::op0uc6":  {
                                                               "values":  {
-                                                                             "매출액":  "29,641",
-                                                                             "영업이익":  "3,291",
-                                                                             "당기순이익":  "1,272",
-                                                                             "자본총계":  "15,471",
-                                                                             "현금및현금성자산":  "2,282",
-                                                                             "Deal Value":  "17,800",
-                                                                             "% Stake":  "56.2",
-                                                                             "시가총액":  "11,111"
+                                                                             "매출액":  "1,647",
+                                                                             "영업이익":  "0",
+                                                                             "감가상각비(D\u0026A)":  "41",
+                                                                             "당기순이익":  "8",
+                                                                             "자본총계":  "555",
+                                                                             "단기차입금":  "240",
+                                                                             "유동성장기차입금":  "0",
+                                                                             "유동리스부채":  "16",
+                                                                             "장기차입금":  "0",
+                                                                             "리스부채":  "5",
+                                                                             "현금및현금성자산":  "277",
+                                                                             "단기금융상품":  "46",
+                                                                             "Deal Value":  "504",
+                                                                             "% Stake":  "74.94",
+                                                                             "시가총액":  "394"
                                                                          },
-                                                              "savedAt":  "2026. 6. 12. 17시 43분 23초",
-                                                              "weekDate":  "2026-06-12",
-                                                              "headline":  "한국앤컴퍼니, 롯데렌탈 인수 검토 본격화…Affinity案 1.78조 벤치마크"
+                                                              "savedAt":  "2026. 10. 5. 11시 27분 13초",
+                                                              "weekDate":  "2026-10-02",
+                                                              "headline":  "범LG家 구미현, 의류 ODM 상장사 \u0027씨싸이트\u0027 지분 74.94%를 504억원에 인수"
                                                           }
                 }
 }
