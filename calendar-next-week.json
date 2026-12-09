@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-08T22:00:33Z",
-    "updatedKr":  "2026-12-09 07:00:33",
+    "updated":  "2026-12-09T00:00:24Z",
+    "updatedKr":  "2026-12-09 09:00:24",
     "countries":  [
                       "5",
                       "35",
@@ -20,10 +20,10 @@
                        "importance":  3,
                        "indicator":  "10-Year Note Auction",
                        "period":  "",
-                       "actual":  "",
+                       "actual":  "4.977%",
                        "forecast":  "",
                        "previous":  "5.020%",
-                       "type":  "preview"
+                       "type":  "review"
                    },
                    {
                        "id":  "516974",
