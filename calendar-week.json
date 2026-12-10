@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-10T00:20:00Z",
-    "updatedKr":  "2026-12-10 09:20:00",
+    "updated":  "2026-12-10T22:00:33Z",
+    "updatedKr":  "2026-12-11 07:00:33",
     "countries":  [
                       "5",
                       "35",
@@ -140,10 +140,10 @@
                        "importance":  2,
                        "indicator":  "Core CPI (YoY)",
                        "period":  "Nov",
-                       "actual":  "",
+                       "actual":  "2.9%",
                        "forecast":  "2.9%",
                        "previous":  "2.6%",
-                       "type":  "preview",
+                       "type":  "review",
                        "pinned":  true
                    },
                    {
@@ -156,10 +156,10 @@
                        "importance":  3,
                        "indicator":  "CPI (MoM)",
                        "period":  "Nov",
-                       "actual":  "",
+                       "actual":  "-0.1%",
                        "forecast":  "-0.1%",
                        "previous":  "0.4%",
-                       "type":  "preview",
+                       "type":  "review",
                        "pinned":  true
                    },
                    {
@@ -172,10 +172,10 @@
                        "importance":  3,
                        "indicator":  "CPI (YoY)",
                        "period":  "Nov",
-                       "actual":  "",
+                       "actual":  "3.7%",
                        "forecast":  "3.7%",
                        "previous":  "3.7%",
-                       "type":  "preview",
+                       "type":  "review",
                        "pinned":  true
                    },
                    {
@@ -188,10 +188,10 @@
                        "importance":  3,
                        "indicator":  "Core CPI (MoM)",
                        "period":  "Nov",
-                       "actual":  "",
+                       "actual":  "0.2%",
                        "forecast":  "0.2%",
                        "previous":  "0.3%",
-                       "type":  "preview",
+                       "type":  "review",
                        "pinned":  true
                    }
                ]
