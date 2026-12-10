@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-10T22:00:34Z",
-    "updatedKr":  "2026-12-11 07:00:34",
+    "updated":  "2026-12-10T23:13:41Z",
+    "updatedKr":  "2026-12-11 08:13:41",
     "source":  "data.go.kr #15101609 (관세청 품목별 수출입실적 GW)",
     "range":  "2025-2026",
     "ssd":  [
@@ -2080,8 +2080,8 @@
                     "weight":  252535,
                     "unitPrice":  12630.06,
                     "expDlrRaw":  3189531184,
-                    "impDlrRaw":  233645897,
-                    "impWgtRaw":  227235
+                    "impDlrRaw":  233644804,
+                    "impWgtRaw":  227215
                 },
                 {
                     "month":  "2026-04",
@@ -2107,7 +2107,7 @@
                     "weight":  242779,
                     "unitPrice":  21238.45,
                     "expDlrRaw":  5156249189,
-                    "impDlrRaw":  285570387,
+                    "impDlrRaw":  285564174,
                     "impWgtRaw":  230757
                 },
                 {
@@ -6387,7 +6387,7 @@
                      "weight":  134749,
                      "unitPrice":  48169.39,
                      "expDlrRaw":  6490777059,
-                     "impDlrRaw":  925323614,
+                     "impDlrRaw":  925325250,
                      "impWgtRaw":  37762
                  },
                  {
@@ -6396,7 +6396,7 @@
                      "weight":  145289,
                      "unitPrice":  55148.32,
                      "expDlrRaw":  8012443877,
-                     "impDlrRaw":  1212665814,
+                     "impDlrRaw":  1212665823,
                      "impWgtRaw":  43959
                  },
                  {
@@ -8586,10 +8586,10 @@
                 },
                 {
                     "month":  "2026-07",
-                    "value":  10087,
-                    "weight":  105714,
-                    "unitPrice":  95417.3,
-                    "expDlrRaw":  10086944182,
+                    "value":  10135,
+                    "weight":  106134,
+                    "unitPrice":  95492.16,
+                    "expDlrRaw":  10134965128,
                     "impDlrRaw":  1600266240,
                     "impWgtRaw":  10821
                 },
