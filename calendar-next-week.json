@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-09T00:00:24Z",
-    "updatedKr":  "2026-12-09 09:00:24",
+    "updated":  "2026-12-10T00:18:50Z",
+    "updatedKr":  "2026-12-10 09:18:50",
     "countries":  [
                       "5",
                       "35",
@@ -35,7 +35,7 @@
                        "importance":  3,
                        "indicator":  "Fed Interest Rate Decision",
                        "period":  "",
-                       "actual":  "",
+                       "actual":  "4.00%~4.25%",
                        "forecast":  "4.00%~4.25%",
                        "previous":  "3.75%~4.00%",
                        "type":  "preview"

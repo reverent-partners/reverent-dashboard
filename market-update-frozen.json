@@ -122,7 +122,7 @@
                          "importance":  3,
                          "indicator":  "Fed Interest Rate Decision",
                          "period":  "",
-                         "actual":  "",
+                         "actual":  "4.00%~4.25%",
                          "forecast":  "4.00%~4.25%",
                          "previous":  "3.75%~4.00%",
                          "type":  "preview"
