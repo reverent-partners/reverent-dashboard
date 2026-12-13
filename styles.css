@@ -3652,6 +3652,16 @@ html, body {
 .deals-subtable .deals-summary-table tbody td {
   padding: 5px 7px;
 }
+/* 한글은 단어(띄어쓰기) 단위로만 줄바꿈 — "선행 거래"가 "선행 거/래"처럼 잘리지 않게.
+   헤더는 한 줄 고정. */
+.deals-subtable .deals-summary-table th,
+.deals-subtable .deals-summary-table td {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.deals-subtable .deals-summary-table thead th {
+  white-space: nowrap;
+}
 
 /* 표 아래 코멘트 (md의 "> 📌 ..." 줄) — 카드뉴스 코멘트 형식 */
 .deals-subtable-notes {
