@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "updated":  "2026-12-07T01:35:53Z",
+    "updated":  "2026-12-13T03:52:16Z",
     "entries":  {
                     "ipo-mcap-420610":  1020,
                     "macro-notes-2026-07-24":  {
@@ -798,7 +798,7 @@
                                                               "headline":  "삼천리자산운용, 대명에너지 정리…신재생 1호 펀드 청산 가시화"
                                                           },
                     "semicon-comment-time":  "12-04 16:47",
-                    "capmkt-comment-fx":  "달러화는 견조한 지표·안전자산 선호에 6거래일 연속 올라 21개월래 최고(DXY 105)를 기록했으나, 금요일 고용 부진에 하락 전환.\n원/달러는 외국인 순매수·연말 수출업체 원화 수요에 장중 1,310원대(2년 3개월래 최저)까지 하락, 1,322.7원 마감.\n엔화는 160엔대 약세 속 미-일 재무장관 공조 합의로 개입 경계 부각되며 주 후반 강세.",
+                    "capmkt-comment-fx":  "달러화는 매파적 점도표·미 증시 급락에 따른 안전자산 선호로 10일 21개월래 최고(DXY 105.7)를 경신했으나, 금요일 유가 급락에 긴축 부담이 완화되며 반락.\n원/달러는 외국인 대규모 순매도·위험회피에 1,330원대까지 올라 1,327.7원 마감(주간 +5원).\n엔화는 BOJ 인상 기대에도 161.7엔까지 약세(7월 말 이후 최고) 후 개입 경계·미 금리 하락에 주 후반 강세.",
                     "rp::valuation::2026-06-12::b0zyeo":  {
                                                               "values":  {
                                                                              "매출액":  "429",
@@ -1029,8 +1029,8 @@
                                                               "weekDate":  "2026-10-02",
                                                               "headline":  "한화생명·센트로이드PE, EQT로부터 애큐온캐피탈·저축은행 약 9,000억원 인수 SPA"
                                                           },
-                    "capmkt-comment-index":  "코스피는 외국인 5거래일 약 7조원 순매수에 7거래일 연속 올라 5,646p까지 반등했으나, 금요일 OpenAI 매출 정체 보도에 -5.0%(5,241p, 매도 사이드카) 급락.\n미 증시는 OpenAI 수익성 우려·엔비디아 10-Q 제출 연기·고용 쇼크에 금요일 나스닥 -2.4%, 필라델피아 반도체 -6.4%.\nAI·반도체·네오클라우드 매도 속 제약·필수소비재 등 방어주와 사이버보안 테마로 순환매.",
-                    "dashboard-macro-comment-time":  "12-06 14:22",
+                    "capmkt-comment-index":  "코스피는 FOMC 소화·반도체 반등에 10일 5,351p까지 올랐으나, 11일 엔스케일 유동성 위기발 AI 인프라 투매·미 고물가 부담에 -5.36%(5,064p) 급락하며 주간 -3.4%.\n미 증시는 매파적 점도표와 엔스케일 데이터센터 공사 중단에 10일 3% 내외 급락 후, 금요일 유가 급락·ERCOT 감사 재평가에 나스닥 +1.1%·필라델피아 반도체 +4.2% 반등.\nAI 인프라·네오클라우드·전력설비 약세 속 브로드컴(호실적)·마이크론(자사주 매입 제한 해제)과 휴머노이드·조선 테마로 차별화.",
+                    "dashboard-macro-comment-time":  "12-13 12:52",
                     "rp::valuation::2026-07-10::hb2lak":  {
                                                               "values":  {
                                                                              "매출액":  "410",
@@ -1218,7 +1218,7 @@
                                                               "weekDate":  "2026-07-03",
                                                               "headline":  "한화생명, EQT \u0027애큐온캐피탈+저축은행\u0027 인수 우협 선정"
                                                           },
-                    "capmkt-comment-time-fx":  "26. 12. 06. 14:22",
+                    "capmkt-comment-time-fx":  "26. 12. 13. 12:52",
                     "rp::valuation::2026-05-15::6e0irw":  {
                                                               "values":  {
                                                                              "매출액":  "15,578",
@@ -1334,7 +1334,7 @@
                                                             }
                                                         ],
                     "ipo-mcap-417030":  2378,
-                    "capmkt-comment-rate":  "미 국채 10년물은 주 초 유가 급등·견조한 지표에 5%를 돌파(5.09%)했으나, 11월 비농업고용 -6천명·임금 둔화에 금요일 2~5년물 중심 하락.\n12월 FOMC 25bp 인상은 대부분 반영(FedWatch 91%)된 가운데 내년 연속 인상 기대는 약화.\n국고채는 825조 슈퍼예산 국회 통과·금리인상 경계에 30년물이 이틀간 18bp 급등하는 등 장기물 약세.",
+                    "capmkt-comment-rate":  "연준은 기준금리 25bp 만장일치 인상(4.00~4.25%), 점도표상 내년 말 4.6%로 2회 추가 인상을 시사했으나 워시 의장의 \u00279월 이후 금융여건 긴축\u0027 발언에 장기물은 오히려 하락.\n11월 CPI 3.7%(근원 2.9%) 예상 부합과 금요일 유가 급락에 미 10년물은 5%대에서 4.9% 안팎으로 내려왔고, 1월 인상 확률은 80%→70%대 초반으로 하락.\n국고채는 2027년 국고채 장기물 발행 비중 축소(35→30%)에 10년 이상 장기물 강세·커브 플래트닝.",
                     "ipo-mcap-359410":  1537,
                     "macro-notes-2026-09-23--a1yrkusd":  {
                                                              "id":  "muj9v5le4k2cqo",
@@ -1390,7 +1390,7 @@
                                                              "image":  "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTgwIDMzMCIgd2lkdGg9IjExODAiIGhlaWdodD0iMzMwIiBmb250LWZhbWlseT0iJ01hbGd1biBHb3RoaWMnLCdBcHBsZSBTRCBHb3RoaWMgTmVvJyxzYW5zLXNlcmlmIj4KICA8cmVjdCB3aWR0aD0iMTE4MCIgaGVpZ2h0PSIzMzAiIGZpbGw9IiNmZmZmZmYiLz4KCiAgPCEtLSDilIDilIAgTEVGVCBQQU5FTCDilIDilIAgLS0+CiAgPHRleHQgeD0iMjQiIHk9IjM0IiBmb250LXNpemU9IjIxIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWExYTFhIj5TS+2FlOugiOy9pCDquLDsl4Ug6rWs7KGwIOyerO2OuCDrgrTsmqk8L3RleHQ+CiAgPHJlY3QgeD0iMjQiIHk9IjQ0IiB3aWR0aD0iNTMwIiBoZWlnaHQ9IjMiIGZpbGw9IiMxYTFhMWEiLz4KCiAgPCEtLSBTS1QgYm94IC0tPgogIDxyZWN0IHg9IjE1MCIgeT0iNjQiIHdpZHRoPSIyODAiIGhlaWdodD0iNDIiIGZpbGw9IiNkNjMwM2EiLz4KICA8dGV4dCB4PSIyOTAiIHk9IjkyIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TS+2FlOugiOy9pDwvdGV4dD4KCiAgPCEtLSBjb25uZWN0b3JzIC0tPgogIDxwYXRoIGQ9Ik0yOTAgMTA2IEwyOTAgMTMwIE0xMzAgMTMwIEw0NTAgMTMwIE0xMzAgMTMwIEwxMzAgMTU4IE00NTAgMTMwIEw0NTAgMTU4IiBzdHJva2U9IiM3YTdhN2EiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIvPgogIDx0ZXh0IHg9IjEyMiIgeT0iMTUwIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWExYTFhIiB0ZXh0LWFuY2hvcj0iZW5kIj4xMDAlPC90ZXh0PgogIDx0ZXh0IHg9IjQ1OCIgeT0iMTUwIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWExYTFhIj41MSU8L3RleHQ+CgogIDwhLS0gU0vruIzroZzrk5zrsLTrk5wgLS0+CiAgPHJlY3QgeD0iMzAiIHk9IjE1OCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Q2MzAzYSIvPgogIDx0ZXh0IHg9IjEzMCIgeT0iMTgzIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TS+u4jOuhnOuTnOuwtOuTnCjsobTsho3tmozsgqwpPC90ZXh0PgogIDxyZWN0IHg9IjMwIiB5PSIxOTYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMzQiIGZpbGw9IiM4ZjIwMTgiLz4KICA8dGV4dCB4PSIxMzAiIHk9IjIyMSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MC44NDwvdGV4dD4KICA8dGV4dCB4PSIxMzAiIHk9IjI1MiIgZm9udC1zaXplPSIxMy41IiBmaWxsPSIjMWExYTFhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7snKDshKDCt+uvuOuUlOyWtMK37JeU7YSw7ZSE65287J207KaIPC90ZXh0PgogIDx0ZXh0IHg9IjEzMCIgeT0iMjcwIiBmb250LXNpemU9IjEzLjUiIGZpbGw9IiMxYTFhMWEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuyCrOyXhSDtmIHsi6A8L3RleHQ+CgogIDwhLS0g67aE7ZWg67mE7JyoIC0tPgogIDx0ZXh0IHg9IjI5MCIgeT0iMjIxIiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkNjMwM2EiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuu2hO2VoOu5hOycqDwvdGV4dD4KCiAgPCEtLSBTS+2YuOudvOydtOymjCAtLT4KICA8cmVjdCB4PSIzNTAiIHk9IjE1OCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIzOCIgZmlsbD0iI2Q2MzAzYSIvPgogIDx0ZXh0IHg9IjQ1MCIgeT0iMTgzIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TS+2YuOudvOydtOymjCjsi6DshKTtmozsgqwpPC90ZXh0PgogIDxyZWN0IHg9IjM1MCIgeT0iMTk2IiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjM0IiBmaWxsPSIjOGYyMDE4Ii8+CiAgPHRleHQgeD0iNDUwIiB5PSIyMjEiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAuMTY8L3RleHQ+CiAgPHRleHQgeD0iNDUwIiB5PSIyNTIiIGZvbnQtc2l6ZT0iMTMuNSIgZmlsbD0iIzFhMWExYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+642w7J207YSw7IS87YSwIOuwjzwvdGV4dD4KICA8dGV4dCB4PSI0NTAiIHk9IjI3MCIgZm9udC1zaXplPSIxMy41IiBmaWxsPSIjMWExYTFhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7tlbTsoIDsvIDsnbTruJQg7IKs7JeFIO2ZleyepTwvdGV4dD4KCiAgPCEtLSBkaXZpZGVyIC0tPgogIDxsaW5lIHgxPSI2MDAiIHkxPSIyMCIgeDI9IjYwMCIgeTI9IjMwMCIgc3Ryb2tlPSIjZGNkY2RjIiBzdHJva2Utd2lkdGg9IjIiLz4KCiAgPCEtLSDilIDilIAgUklHSFQgUEFORUwg4pSA4pSAIC0tPgogIDx0ZXh0IHg9IjYyOCIgeT0iMzQiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxYTFhMWEiPkFJIOuNsOydtO2EsOyEvO2EsCDsgqzsl4Ug7J6s7KCV67mE7ZWY64qUIFNL7YWU66CI7L2kPC90ZXh0PgogIDxyZWN0IHg9IjYyOCIgeT0iNDQiIHdpZHRoPSI1MjgiIGhlaWdodD0iMyIgZmlsbD0iIzFhMWExYSIvPgoKICA8dGV4dCB4PSI2NjAiIHk9IjcwIiBmb250LXNpemU9IjE0IiBmaWxsPSIjNjY2NjY2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7rspXsnbg8L3RleHQ+CiAgPHRleHQgeD0iNzkwIiB5PSI3MCIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzY2NjY2NiI+7Jet7ZWgPC90ZXh0PgogIDx0ZXh0IHg9IjExNDgiIHk9IjcwIiBmb250LXNpemU9IjE0IiBmaWxsPSIjNjY2NjY2IiB0ZXh0LWFuY2hvcj0iZW5kIj7sp4DrtoQg6rWs7KGwKCUpPC90ZXh0PgogIDxsaW5lIHgxPSI2MjgiIHkxPSI4MCIgeDI9IjExNTYiIHkyPSI4MCIgc3Ryb2tlPSIjY2NjY2NjIiBzdHJva2Utd2lkdGg9IjEiLz4KCiAgPCEtLSByb3cgMSAtLT4KICA8cmVjdCB4PSI2MjgiIHk9IjkwIiB3aWR0aD0iMTI2IiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZTg2MjJhIi8+CiAgPHRleHQgeD0iNjkxIiB5PSIxMTgiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNL7YWU66CI7L2kPC90ZXh0PgogIDx0ZXh0IHg9Ijc5MCIgeT0iMTE4IiBmb250LXNpemU9IjE1IiBmaWxsPSIjMWExYTFhIj5BSSDrjbDsnbTthLDshLzthLAg7IKs7JeFIOy0neq0hDwvdGV4dD4KICA8bGluZSB4MT0iNjI4IiB5MT0iMTQyIiB4Mj0iMTE1NiIgeTI9IjE0MiIgc3Ryb2tlPSIjZTBlMGUwIiBzdHJva2Utd2lkdGg9IjEiLz4KCiAgPCEtLSByb3cgMiAtLT4KICA8cmVjdCB4PSI2MjgiIHk9IjE1MiIgd2lkdGg9IjEyNiIgaGVpZ2h0PSI0NCIgZmlsbD0iI2U4NjIyYSIvPgogIDx0ZXh0IHg9IjY5MSIgeT0iMTgwIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TS+2VmOydtO2NvDwvdGV4dD4KICA8dGV4dCB4PSI3OTAiIHk9IjE3MiIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzFhMWExYSI+7Iug6recIEFJIOuNsOydtO2EsOyEvO2EsDwvdGV4dD4KICA8dGV4dCB4PSI3OTAiIHk9IjE5MiIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzFhMWExYSI+7IKs7JeFIOqwnOuwnMK37KGw7ISxPC90ZXh0PgogIDx0ZXh0IHg9IjEwNTAiIHk9IjE4MCIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjMWExYTFhIj5TS+2FlOugiOy9pDwvdGV4dD4KICA8dGV4dCB4PSIxMTIyIiB5PSIxODAiIGZvbnQtc2l6ZT0iMTQuNSIgZmlsbD0iIzk5OTk5OSI+wrfCt8K3wrfCtzwvdGV4dD4KICA8dGV4dCB4PSIxMTU2IiB5PSIxODAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxYTFhMWEiIHRleHQtYW5jaG9yPSJlbmQiPjEwMDwvdGV4dD4KICA8bGluZSB4MT0iNjI4IiB5MT0iMjA2IiB4Mj0iMTE1NiIgeTI9IjIwNiIgc3Ryb2tlPSIjZTBlMGUwIiBzdHJva2Utd2lkdGg9IjEiLz4KCiAgPCEtLSByb3cgMyAtLT4KICA8cmVjdCB4PSI2MjgiIHk9IjIxNiIgd2lkdGg9IjEyNiIgaGVpZ2h0PSI3MCIgZmlsbD0iI2U4NjIyYSIvPgogIDx0ZXh0IHg9IjY5MSIgeT0iMjU3IiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TS+2YuOudvOydtOymjDwvdGV4dD4KICA8dGV4dCB4PSI3OTAiIHk9IjI0MCIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzFhMWExYSI+6riw7KG0IEFJIOuNsOydtO2EsOyEvO2EsDwvdGV4dD4KICA8dGV4dCB4PSI3OTAiIHk9IjI2MCIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzFhMWExYSI+7Jq07JiBwrftmZXsnqU8L3RleHQ+CiAgPHRleHQgeD0iMTAzMiIgeT0iMjM0IiBmb250LXNpemU9IjE0LjUiIGZpbGw9IiMxYTFhMWEiPlNL7YWU66CI7L2kPC90ZXh0PgogIDx0ZXh0IHg9IjExMDQiIHk9IjIzNCIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjOTk5OTk5Ij7Ct8K3wrfCt8K3PC90ZXh0PgogIDx0ZXh0IHg9IjExNTYiIHk9IjIzNCIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFhMWExYSIgdGV4dC1hbmNob3I9ImVuZCI+NTE8L3RleHQ+CiAgPHRleHQgeD0iMTAzMiIgeT0iMjU4IiBmb250LXNpemU9IjE0LjUiIGZpbGw9IiMxYTFhMWEiPktLUjwvdGV4dD4KICA8dGV4dCB4PSIxMDc0IiB5PSIyNTgiIGZvbnQtc2l6ZT0iMTQuNSIgZmlsbD0iIzk5OTk5OSI+wrfCt8K3wrfCt8K3wrfCt8K3wrc8L3RleHQ+CiAgPHRleHQgeD0iMTE1NiIgeT0iMjU4IiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWExYTFhIiB0ZXh0LWFuY2hvcj0iZW5kIj4yOTwvdGV4dD4KICA8dGV4dCB4PSIxMDMyIiB5PSIyODIiIGZvbnQtc2l6ZT0iMTQuNSIgZmlsbD0iIzFhMWExYSI+SU1N7Luo7IaM7Iuc7JeEPC90ZXh0PgogIDx0ZXh0IHg9IjExMzAiIHk9IjI4MiIgZm9udC1zaXplPSIxNC41IiBmaWxsPSIjOTk5OTk5Ij7Ct8K3PC90ZXh0PgogIDx0ZXh0IHg9IjExNTYiIHk9IjI4MiIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFhMWExYSIgdGV4dC1hbmNob3I9ImVuZCI+MjA8L3RleHQ+CiAgPGxpbmUgeDE9IjYyOCIgeTE9IjI5NiIgeDI9IjExNTYiIHkyPSIyOTYiIHN0cm9rZT0iI2NjY2NjYyIgc3Ryb2tlLXdpZHRoPSIxIi8+CgogIDx0ZXh0IHg9IjI0IiB5PSIzMTgiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM5OTk5OTkiPuyerOq1rOyEsSDrj4TtlbQg4oCUIOybkCDquLDsgqwg6re4656Y7ZS9KO2VnOq1reqyveygnCkg6riw7KSAIMK3IDIwMjYuMDguMjg8L3RleHQ+Cjwvc3ZnPgo="
                                                          },
                     "ipo-mcap-439270":  1967,
-                    "capmkt-comment-time-index":  "26. 12. 06. 14:22",
+                    "capmkt-comment-time-index":  "26. 12. 13. 12:52",
                     "rp::valuation::2026-05-15::fh8pl2":  {
                                                               "values":  {
                                                                              "EBITDA":  "300",
@@ -1512,7 +1512,7 @@
 
                                                          ],
                     "ipo-mcap-0091L0":  2805,
-                    "capmkt-comment-time-rate":  "26. 12. 06. 14:22",
+                    "capmkt-comment-time-rate":  "26. 12. 13. 12:52",
                     "rp::valuation::2026-06-12::6uwsr2":  {
                                                               "values":  {
                                                                              "매출액":  "8,830",
@@ -1673,7 +1673,7 @@
                                                               "weekDate":  "2026-07-03",
                                                               "headline":  "롯데렌탈, TPG로 기운다…단독 실사 착수·7월 말 SPA 유력"
                                                           },
-                    "capmkt-comment-commodity":  "국제유가는 호르무즈 해협 유조선 피격에 주 초 급등(WTI 87달러)했으나, 미 원유재고 증가·생산 사상 최고와 미-이란 대화 기대에 84달러대로 반락.\n금은 비트코인 급락(5만달러 하회)발 안전자산 수요와 고용 부진 후 금리·달러 하락에 강세.\n구리는 AI 데이터센터 투자 불안·미 고용 부진에 약세, 곡물은 남미 공급 확대 전망에 하락.",
+                    "capmkt-comment-commodity":  "국제유가는 호르무즈 긴장에도 미 원유재고 5주 연속 증가에 약보합 후, 금요일 미 하원 이란 종전 결의안·이스라엘 정권 교체로 장중 7% 넘게 급락해 4개월래 최저.\n금은 FOMC 후 워시 발언에 3,800달러선까지 반등했으나 달러 급등·연준위원 매파 발언에 반락.\n구리는 AI 인프라 투자 불안·상하이 재고 급증에 약세, 곡물은 WASDE의 미 옥수수 재고 상향에 하락.",
                     "rp::valuation::2026-08-14::wyi8jd":  {
                                                               "values":  {
                                                                              "매출액":  "28,649",
@@ -1758,8 +1758,8 @@
                                                               "weekDate":  "2026-08-07",
                                                               "headline":  "베인캐피탈, 공차글로벌 인수 — 약 9,000억원, 한·일 사무소 공조로 통합 인수"
                                                           },
-                    "capmkt-comment-time-commodity":  "26. 12. 06. 14:22",
-                    "dashboard-macro-comment":  "차주는 FOMC·CPI 주간 — 9일(현지) FOMC 25bp 인상(4.00~4.25%) 유력(FedWatch 91%), 점도표·워시 의장 회견으로 내년 추가 인상 속도 주목.\n10일 미 11월 CPI(헤드라인 3.7%·근원 2.9% 예상), 10년물(9일)·30년물(10일) 국채 입찰, 엔비디아 10-Q 제출 시한(9일)·젠슨 황 하원 비공개 청문회.\n실적: 브로드컴·어도비(9일), 시에나·코스트코(10일), TSMC 11월 매출; 10일 한국 선물옵션 동시만기, 11일 나스닥100 정기변경.",
+                    "capmkt-comment-time-commodity":  "26. 12. 13. 12:52",
+                    "dashboard-macro-comment":  "차주는 중앙은행·실적 주간 — 17일 ECB(예금금리 2.50→2.75% 인상 예상)·BOE, 18일 BOJ(1.25→1.50% 인상 예상) 회의로 글로벌 동시 긴축 속도 주목.\n지표: 15일 미 11월 PPI·뉴욕 연은지수, 16일 소매판매·산업생산·S\u0026P PMI, 17일 유로존 CPI·필라델피아 연은지수, 18일 일본 CPI; 14~15일 G20 미-중 정상회담(무역휴전 연장).\n실적: 오라클(14일), 자빌(16일), 마이크론·나이키(17일); 15일 ERCOT 전력망 심사 일정·앤트로픽 보호예수 해제, 18일 미 분기 선물옵션 만기.",
                     "rp::valuation::2026-06-12::xgufgs":  {
                                                               "values":  {
                                                                              "Deal Value":  "2,000",
