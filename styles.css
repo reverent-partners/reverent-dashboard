@@ -3653,6 +3653,20 @@ html, body {
   padding: 5px 7px;
 }
 
+/* 표 아래 코멘트 (md의 "> 📌 ..." 줄) — 카드뉴스 코멘트 형식 */
+.deals-subtable-notes {
+  margin: 8px 0 2px;
+  padding: 8px 11px;
+  background: #f6f8fb;
+  border-left: 3px solid var(--navy);
+  border-radius: 0 4px 4px 0;
+  font-size: 12px;
+  line-height: 1.55;
+  color: #2b3445;
+}
+.deals-subtable-notes p { margin: 0; }
+.deals-subtable-notes p + p { margin-top: 5px; }
+
 /* 카드뉴스 토글 — 기본 접힘 (<details> without open) */
 summary.deals-subtable-title {
   cursor: pointer;

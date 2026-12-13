@@ -1397,6 +1397,14 @@ function parseDealFlow(md) {
         article.tables[article.tables.length - 1].lines.push(line);
         continue;
       }
+      // "> ..." lines right under a sub-table = card-news style comment (2026-12-13).
+      const qm = line.match(/^\s*>\s?(.*)$/);
+      if (qm) {
+        const t = article.tables[article.tables.length - 1];
+        if (!t.notes) t.notes = [];
+        if (qm[1].trim()) t.notes.push(qm[1].trim());
+        continue;
+      }
       if (line.trim() !== '') inTable = false;
     }
     // Bullets for article
@@ -2135,8 +2143,12 @@ function renderDealArticle(a, weekDate, allowNotes = false) {
   // Opt-in collapsed toggle: an H4 title ending in "[접기]" renders as a
   // <details> closed by default (2026-10-30, 골프존카운티 홀당 Comps only).
   const tablesHtml = (a.tables || []).map((t) => {
-    const tbl = renderMdTable(t.lines);
-    if (!tbl) return '';
+    const rendered = renderMdTable(t.lines);
+    if (!rendered) return '';
+    const notesHtml = (t.notes || []).length
+      ? `<div class="deals-subtable-notes">${t.notes.map(n => `<p>${linkifyInline(n)}</p>`).join('')}</div>`
+      : '';
+    const tbl = rendered + notesHtml;
     const fold = /\s*\[접기\]\s*$/;
     if (fold.test(t.title)) {
       const title = t.title.replace(fold, '');
