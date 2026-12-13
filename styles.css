@@ -3662,6 +3662,10 @@ html, body {
 .deals-subtable .deals-summary-table thead th {
   white-space: nowrap;
 }
+/* PBR 값("1.08x")이 "1.08 / x"로 끊기지 않게 */
+.deals-subtable .deals-summary-table td[data-col="PBR"] {
+  white-space: nowrap;
+}
 
 /* 표 아래 코멘트 (md의 "> 📌 ..." 줄) — 카드뉴스 코멘트 형식 */
 .deals-subtable-notes {
