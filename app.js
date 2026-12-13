@@ -2157,8 +2157,8 @@ function renderDealArticle(a, weekDate, allowNotes = false) {
         <h3 class="news-headline">${linkifyInline(a.headline)}</h3>
       </div>
       ${bulletsHtml}
-      ${tablesHtml}
       ${valuationHtml}
+      ${tablesHtml}
       ${notesHtml}
     </div>
   `;
