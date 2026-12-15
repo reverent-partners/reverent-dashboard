@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-14T22:02:28Z",
-    "updatedKr":  "2026-12-15 07:02:28",
+    "updated":  "2026-12-15T22:00:34Z",
+    "updatedKr":  "2026-12-16 07:00:34",
     "countries":  [
                       "5",
                       "35",
@@ -112,10 +112,10 @@
                        "importance":  3,
                        "indicator":  "PPI (MoM)",
                        "period":  "Nov",
-                       "actual":  "",
-                       "forecast":  "-0.2%",
+                       "actual":  "-0.1%",
+                       "forecast":  "-0.1%",
                        "previous":  "0.3%",
-                       "type":  "preview",
+                       "type":  "review",
                        "pinned":  true
                    },
                    {
