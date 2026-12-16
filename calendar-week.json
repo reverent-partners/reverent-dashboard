@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-15T23:39:24Z",
-    "updatedKr":  "2026-12-16 08:39:24",
+    "updated":  "2026-12-16T22:00:34Z",
+    "updatedKr":  "2026-12-17 07:00:34",
     "countries":  [
                       "5",
                       "35",
@@ -176,10 +176,10 @@
                        "importance":  3,
                        "indicator":  "Retail Sales (MoM)",
                        "period":  "Nov",
-                       "actual":  "",
+                       "actual":  "0.0%",
                        "forecast":  "0.0%",
                        "previous":  "0.2%",
-                       "type":  "preview"
+                       "type":  "review"
                    },
                    {
                        "id":  "562433",
