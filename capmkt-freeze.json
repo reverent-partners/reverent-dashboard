@@ -1,26 +1,26 @@
 {
-    "capturedAt":  "2026-12-11 18:05:10",
+    "capturedAt":  "2026-12-18 07:00:20",
     "capturedDow":  "Friday",
     "cds":  [
                 {
                     "key":  "CDS_US",
-                    "current":  33.03,
-                    "wow":  0,
-                    "mom":  -1.9,
-                    "ytd":  6.5,
+                    "current":  32.28,
+                    "wow":  -0.7,
+                    "mom":  -3,
+                    "ytd":  5.7,
                     "type":  "bp_abs",
-                    "asOf":  "2026-12-11",
+                    "asOf":  "2026-12-17",
                     "ok":  true,
                     "source":  "wgb"
                 },
                 {
                     "key":  "CDS_CN",
-                    "current":  35.17,
-                    "wow":  1.6,
-                    "mom":  0.5,
+                    "current":  35.16,
+                    "wow":  0.5,
+                    "mom":  1.3,
                     "ytd":  -8.3,
                     "type":  "bp_abs",
-                    "asOf":  "2026-12-11",
+                    "asOf":  "2026-12-17",
                     "ok":  true,
                     "source":  "wgb"
                 }

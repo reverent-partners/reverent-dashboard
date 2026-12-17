@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-17T05:00:26Z",
-    "updatedKr":  "2026-12-17 14:00:26",
+    "updated":  "2026-12-17T22:00:33Z",
+    "updatedKr":  "2026-12-18 07:00:33",
     "frozenDow":  "Sunday",
     "reviewRange":  "2026-12-07~2026-12-11",
     "previewRange":  "2026-12-14~2026-12-18",
@@ -203,10 +203,10 @@
                          "importance":  3,
                          "indicator":  "Initial Jobless Claims",
                          "period":  "",
-                         "actual":  "",
+                         "actual":  "181K",
                          "forecast":  "195K",
                          "previous":  "193K",
-                         "type":  "preview"
+                         "type":  "review"
                      },
                      {
                          "id":  "562444",
@@ -218,10 +218,10 @@
                          "importance":  3,
                          "indicator":  "Philadelphia Fed Manufacturing Index",
                          "period":  "Dec",
-                         "actual":  "",
+                         "actual":  "2.3",
                          "forecast":  "12.3",
                          "previous":  "6.3",
-                         "type":  "preview"
+                         "type":  "review"
                      },
                      {
                          "id":  "556859",
