@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-17T22:00:32Z",
-    "updatedKr":  "2026-12-18 07:00:32",
+    "updated":  "2026-12-17T23:13:00Z",
+    "updatedKr":  "2026-12-18 08:13:00",
     "countries":  [
                       "5",
                       "35",
@@ -99,10 +99,10 @@
                        "importance":  3,
                        "indicator":  "Deposit Facility Rate",
                        "period":  "Dec",
-                       "actual":  "",
+                       "actual":  "2.75%",
                        "forecast":  "2.75%",
                        "previous":  "2.50%",
-                       "type":  "preview"
+                       "type":  "review"
                    },
                    {
                        "id":  "563002",
@@ -114,10 +114,10 @@
                        "importance":  3,
                        "indicator":  "Initial Jobless Claims",
                        "period":  "",
-                       "actual":  "",
+                       "actual":  "181K",
                        "forecast":  "195K",
                        "previous":  "193K",
-                       "type":  "preview"
+                       "type":  "review"
                    },
                    {
                        "id":  "562444",
@@ -129,10 +129,10 @@
                        "importance":  3,
                        "indicator":  "Philadelphia Fed Manufacturing Index",
                        "period":  "Dec",
-                       "actual":  "",
+                       "actual":  "2.3",
                        "forecast":  "12.3",
                        "previous":  "6.3",
-                       "type":  "preview"
+                       "type":  "review"
                    },
                    {
                        "id":  "556859",

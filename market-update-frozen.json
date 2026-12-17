@@ -188,10 +188,10 @@
                          "importance":  3,
                          "indicator":  "Deposit Facility Rate",
                          "period":  "Dec",
-                         "actual":  "",
+                         "actual":  "2.75%",
                          "forecast":  "2.75%",
                          "previous":  "2.50%",
-                         "type":  "preview"
+                         "type":  "review"
                      },
                      {
                          "id":  "563002",
