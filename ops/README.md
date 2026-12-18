@@ -46,6 +46,17 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\ops\take-today.ps1 -Releas
 - 그 날짜에만 `roles`보다 우선합니다. **다음 날이면 자동으로 무시**되어 원래 당번이 다시 맡습니다. 지울 필요가 없습니다.
 - 예비 당번 PC에 운영 번들을 설치해 두었다면, Claude에게 "오늘 내가 RMM 당번이야"라고 말하는 것으로 위 명령 + 그날 이미 지나간 작업의 순차 실행까지 처리됩니다(번들의 `rmm-today` 스킬).
 
+### 여러 날 맡기기
+
+며칠 이상이면 `today` 대신 `roles.primary` 자체를 바꿨다가 되돌립니다. 바꿀 때 `today` 기록도 함께 지웁니다.
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\ops\set-primary.ps1 -Owner <대체 PC 이름> -Note "대체운영 12/19~1/4"
+powershell -NoProfile -ExecutionPolicy Bypass -File .\ops\set-primary.ps1 -Owner self   # 이 PC로 되돌리기
+```
+
+계속 켜져 있는 PC에 시작·종료 시각으로 일회성 Windows 작업을 걸어 두면 사람이 기억할 필요가 없습니다.
+
 ## 새 PC에 세팅하기
 
 준비물: Git for Windows, GitHub 계정(회사 org `reverent-partners`의 `market-monitor` 팀 초대 수락), 본인 API 키들.
