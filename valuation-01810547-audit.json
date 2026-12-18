@@ -1,0 +1,39 @@
+﻿{
+    "company":  "J1Global",
+    "corp_code":  "01810547",
+    "source":  "DART raw document",
+    "report_nm":  "감사보고서 (2025.12)",
+    "rcept_no":  "20260407000813",
+    "rcept_dt":  "20260407",
+    "fiscal_period":  "FY2025",
+    "unit":  "100M KRW",
+    "pnl":  {
+                "revenue":  269,
+                "operating_income":  87,
+                "depreciation":  0,
+                "amortisation":  0,
+                "da_total":  0,
+                "ebitda":  87,
+                "net_income":  73
+            },
+    "equity_total":  248,
+    "liabilities":  42,
+    "assets":  290,
+    "debt":  {
+                 "st_borrowings":  20,
+                 "current_lt_borrowings":  null,
+                 "lt_borrowings":  null,
+                 "bonds":  null,
+                 "current_lease":  1,
+                 "lease":  0
+             },
+    "cash":  {
+                 "cash_and_equivalents":  33,
+                 "st_financial_invest":  37
+             },
+    "derived":  {
+                    "total_debt":  21,
+                    "total_cash":  70,
+                    "net_debt":  -49
+                }
+}

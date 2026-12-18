@@ -1,0 +1,31 @@
+{
+    "company":  "Yusu",
+    "corp_code":  "00163691",
+    "fiscal_period":  "LTM 3Q26 (FY2025 + 3Q(9M cum)2026 - 3Q(9M cum)2025)",
+    "unit":  "100M KRW",
+    "fetched_at":  "2026-12-18 16:21:03",
+    "pnl":  {
+                "revenue":  4667,
+                "operating_income":  297,
+                "depreciation":  null,
+                "ebitda":  null,
+                "net_income":  80
+            },
+    "equity_total":  4156,
+    "debt":  {
+                 "st_borrowings":  null,
+                 "current_lt_borrowings":  0,
+                 "current_lease":  46,
+                 "lt_borrowings":  0,
+                 "nc_lease":  129
+             },
+    "cash":  {
+                 "cash_and_equivalents":  1776,
+                 "st_financial_invest":  201
+             },
+    "derived":  {
+                    "total_debt":  175,
+                    "total_cash":  1977,
+                    "net_debt":  -1802
+                }
+}

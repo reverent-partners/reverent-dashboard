@@ -1,0 +1,39 @@
+﻿{
+    "company":  "SGCGreenPower",
+    "corp_code":  "01062432",
+    "source":  "DART raw document",
+    "report_nm":  "감사보고서 (2025.12)",
+    "rcept_no":  "20260319000341",
+    "rcept_dt":  "20260319",
+    "fiscal_period":  "FY2025",
+    "unit":  "100M KRW",
+    "pnl":  {
+                "revenue":  1811,
+                "operating_income":  185,
+                "depreciation":  0,
+                "amortisation":  0,
+                "da_total":  0,
+                "ebitda":  185,
+                "net_income":  80
+            },
+    "equity_total":  1121,
+    "liabilities":  2450,
+    "assets":  3571,
+    "debt":  {
+                 "st_borrowings":  230,
+                 "current_lt_borrowings":  0,
+                 "lt_borrowings":  2000,
+                 "bonds":  null,
+                 "current_lease":  null,
+                 "lease":  0
+             },
+    "cash":  {
+                 "cash_and_equivalents":  90,
+                 "st_financial_invest":  null
+             },
+    "derived":  {
+                    "total_debt":  2230,
+                    "total_cash":  90,
+                    "net_debt":  2140
+                }
+}

@@ -1,0 +1,31 @@
+{
+    "company":  "ITM",
+    "corp_code":  "00579980",
+    "fiscal_period":  "LTM 3Q26 (FY2025 + 3Q(9M cum)2026 - 3Q(9M cum)2025)",
+    "unit":  "100M KRW",
+    "fetched_at":  "2026-12-18 16:21:05",
+    "pnl":  {
+                "revenue":  3827,
+                "operating_income":  -158,
+                "depreciation":  null,
+                "ebitda":  null,
+                "net_income":  -1460
+            },
+    "equity_total":  -116,
+    "debt":  {
+                 "st_borrowings":  2889,
+                 "current_lt_borrowings":  null,
+                 "current_lease":  2,
+                 "lt_borrowings":  25,
+                 "nc_lease":  14
+             },
+    "cash":  {
+                 "cash_and_equivalents":  318,
+                 "st_financial_invest":  null
+             },
+    "derived":  {
+                    "total_debt":  2930,
+                    "total_cash":  318,
+                    "net_debt":  2612
+                }
+}
