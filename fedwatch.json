@@ -1,19 +1,19 @@
 {
-    "updated":  "2026-12-18T06:45:32Z",
-    "updatedKr":  "2026-12-18 15:45:32",
+    "updated":  "2026-12-20T22:00:23Z",
+    "updatedKr":  "2026-12-21 07:00:23",
     "source":  "CME 30-Day Fed Funds Futures (Yahoo ZQ) + NY Fed EFFR - CME FedWatch methodology",
     "effr":  4.14,
     "targetFrom":  4,
     "targetTo":  4.25,
-    "effrDate":  "2026-12-16",
+    "effrDate":  "2026-12-17",
     "meetings":  [
                      {
                          "idx":  0,
                          "date":  "Jan 27, 2027",
                          "iso":  "2027-01-27",
                          "meetingTime":  "Jan 27, 2027 01:00PM ET",
-                         "futurePrice":  95.835,
-                         "impliedRate":  4.165,
+                         "futurePrice":  95.83,
+                         "impliedRate":  4.17,
                          "hikeProb":  84,
                          "probabilities":  [
                                                {
@@ -35,25 +35,25 @@
                          "date":  "Mar 17, 2027",
                          "iso":  "2027-03-17",
                          "meetingTime":  "Mar 17, 2027 02:00PM ET",
-                         "futurePrice":  95.565,
-                         "impliedRate":  4.435,
-                         "hikeProb":  70.3,
+                         "futurePrice":  95.57,
+                         "impliedRate":  4.43,
+                         "hikeProb":  66.1,
                          "probabilities":  [
                                                {
                                                    "range":  "4.00 - 4.25",
-                                                   "current":  4.8,
+                                                   "current":  5.4,
                                                    "prevDay":  4.8,
                                                    "prevWeek":  7.6
                                                },
                                                {
                                                    "range":  "4.25 - 4.50",
-                                                   "current":  36.2,
+                                                   "current":  39,
                                                    "prevDay":  36.2,
                                                    "prevWeek":  42.8
                                                },
                                                {
                                                    "range":  "4.50 - 4.75",
-                                                   "current":  59,
+                                                   "current":  55.6,
                                                    "prevDay":  59,
                                                    "prevWeek":  49.6
                                                }
@@ -64,31 +64,31 @@
                          "date":  "Apr 28, 2027",
                          "iso":  "2027-04-28",
                          "meetingTime":  "Apr 28, 2027 02:00PM ET",
-                         "futurePrice":  95.465,
-                         "impliedRate":  4.535,
-                         "hikeProb":  29.7,
+                         "futurePrice":  95.47,
+                         "impliedRate":  4.53,
+                         "hikeProb":  37.9,
                          "probabilities":  [
                                                {
                                                    "range":  "4.00 - 4.25",
-                                                   "current":  3.3,
+                                                   "current":  3.4,
                                                    "prevDay":  3.2,
                                                    "prevWeek":  4.9
                                                },
                                                {
                                                    "range":  "4.25 - 4.50",
-                                                   "current":  26.9,
+                                                   "current":  26.3,
                                                    "prevDay":  26.2,
                                                    "prevWeek":  30.1
                                                },
                                                {
                                                    "range":  "4.50 - 4.75",
-                                                   "current":  52.2,
+                                                   "current":  49.3,
                                                    "prevDay":  51.8,
                                                    "prevWeek":  47.2
                                                },
                                                {
                                                    "range":  "4.75 - 5.00",
-                                                   "current":  17.5,
+                                                   "current":  21,
                                                    "prevDay":  18.7,
                                                    "prevWeek":  17.9
                                                }
@@ -99,37 +99,37 @@
                          "date":  "Jun 16, 2027",
                          "iso":  "2027-06-16",
                          "meetingTime":  "Jun 16, 2027 02:00PM ET",
-                         "futurePrice":  95.34,
-                         "impliedRate":  4.66,
+                         "futurePrice":  95.33,
+                         "impliedRate":  4.67,
                          "hikeProb":  48,
                          "probabilities":  [
                                                {
                                                    "range":  "4.00 - 4.25",
-                                                   "current":  1.7,
+                                                   "current":  1.8,
                                                    "prevDay":  1.8,
                                                    "prevWeek":  2.5
                                                },
                                                {
                                                    "range":  "4.25 - 4.50",
-                                                   "current":  15.6,
+                                                   "current":  15.3,
                                                    "prevDay":  16.1,
                                                    "prevWeek":  18
                                                },
                                                {
                                                    "range":  "4.50 - 4.75",
-                                                   "current":  40.1,
+                                                   "current":  38.3,
                                                    "prevDay":  40.5,
                                                    "prevWeek":  39
                                                },
                                                {
                                                    "range":  "4.75 - 5.00",
-                                                   "current":  34.2,
+                                                   "current":  34.6,
                                                    "prevDay":  33.3,
                                                    "prevWeek":  31.9
                                                },
                                                {
                                                    "range":  "5.00 - 5.25",
-                                                   "current":  8.4,
+                                                   "current":  10.1,
                                                    "prevDay":  8.2,
                                                    "prevWeek":  8.6
                                                }
@@ -140,37 +140,37 @@
                          "date":  "Jul 28, 2027",
                          "iso":  "2027-07-28",
                          "meetingTime":  "Jul 28, 2027 02:00PM ET",
-                         "futurePrice":  95.32,
-                         "impliedRate":  4.68,
+                         "futurePrice":  95.3,
+                         "impliedRate":  4.7,
                          "hikeProb":  0,
                          "probabilities":  [
                                                {
                                                    "range":  "4.00 - 4.25",
-                                                   "current":  1.7,
+                                                   "current":  1.8,
                                                    "prevDay":  1.8,
                                                    "prevWeek":  2.5
                                                },
                                                {
                                                    "range":  "4.25 - 4.50",
-                                                   "current":  15.6,
+                                                   "current":  15.3,
                                                    "prevDay":  16.1,
                                                    "prevWeek":  18
                                                },
                                                {
                                                    "range":  "4.50 - 4.75",
-                                                   "current":  40.1,
+                                                   "current":  38.3,
                                                    "prevDay":  40.5,
                                                    "prevWeek":  39
                                                },
                                                {
                                                    "range":  "4.75 - 5.00",
-                                                   "current":  34.2,
+                                                   "current":  34.6,
                                                    "prevDay":  33.3,
                                                    "prevWeek":  31.9
                                                },
                                                {
                                                    "range":  "5.00 - 5.25",
-                                                   "current":  8.4,
+                                                   "current":  10.1,
                                                    "prevDay":  8.2,
                                                    "prevWeek":  8.6
                                                }
@@ -181,37 +181,37 @@
                          "date":  "Sep 22, 2027",
                          "iso":  "2027-09-22",
                          "meetingTime":  "Sep 22, 2027 02:00PM ET",
-                         "futurePrice":  95.31,
-                         "impliedRate":  4.69,
+                         "futurePrice":  95.285,
+                         "impliedRate":  4.715,
                          "hikeProb":  0,
                          "probabilities":  [
                                                {
                                                    "range":  "4.00 - 4.25",
-                                                   "current":  1.7,
+                                                   "current":  1.8,
                                                    "prevDay":  1.8,
                                                    "prevWeek":  2.5
                                                },
                                                {
                                                    "range":  "4.25 - 4.50",
-                                                   "current":  15.6,
+                                                   "current":  15.3,
                                                    "prevDay":  16.1,
                                                    "prevWeek":  18
                                                },
                                                {
                                                    "range":  "4.50 - 4.75",
-                                                   "current":  40.1,
+                                                   "current":  38.3,
                                                    "prevDay":  40.5,
                                                    "prevWeek":  39
                                                },
                                                {
                                                    "range":  "4.75 - 5.00",
-                                                   "current":  34.2,
+                                                   "current":  34.6,
                                                    "prevDay":  33.3,
                                                    "prevWeek":  31.9
                                                },
                                                {
                                                    "range":  "5.00 - 5.25",
-                                                   "current":  8.4,
+                                                   "current":  10.1,
                                                    "prevDay":  8.2,
                                                    "prevWeek":  8.6
                                                }
@@ -222,37 +222,37 @@
                          "date":  "Nov 03, 2027",
                          "iso":  "2027-11-03",
                          "meetingTime":  "Nov 03, 2027 02:00PM ET",
-                         "futurePrice":  95.34,
-                         "impliedRate":  4.66,
+                         "futurePrice":  95.31,
+                         "impliedRate":  4.69,
                          "hikeProb":  0,
                          "probabilities":  [
                                                {
                                                    "range":  "4.00 - 4.25",
-                                                   "current":  1.7,
+                                                   "current":  1.8,
                                                    "prevDay":  1.8,
                                                    "prevWeek":  2.5
                                                },
                                                {
                                                    "range":  "4.25 - 4.50",
-                                                   "current":  15.6,
+                                                   "current":  15.3,
                                                    "prevDay":  16.1,
                                                    "prevWeek":  18
                                                },
                                                {
                                                    "range":  "4.50 - 4.75",
-                                                   "current":  40.1,
+                                                   "current":  38.3,
                                                    "prevDay":  40.5,
                                                    "prevWeek":  39
                                                },
                                                {
                                                    "range":  "4.75 - 5.00",
-                                                   "current":  34.2,
+                                                   "current":  34.6,
                                                    "prevDay":  33.3,
                                                    "prevWeek":  31.9
                                                },
                                                {
                                                    "range":  "5.00 - 5.25",
-                                                   "current":  8.4,
+                                                   "current":  10.1,
                                                    "prevDay":  8.2,
                                                    "prevWeek":  8.6
                                                }
@@ -263,37 +263,37 @@
                          "date":  "Dec 15, 2027",
                          "iso":  "2027-12-15",
                          "meetingTime":  "Dec 15, 2027 02:00PM ET",
-                         "futurePrice":  95.38,
-                         "impliedRate":  4.62,
+                         "futurePrice":  95.345,
+                         "impliedRate":  4.655,
                          "hikeProb":  0,
                          "probabilities":  [
                                                {
                                                    "range":  "4.00 - 4.25",
-                                                   "current":  1.7,
+                                                   "current":  1.8,
                                                    "prevDay":  1.8,
                                                    "prevWeek":  2.5
                                                },
                                                {
                                                    "range":  "4.25 - 4.50",
-                                                   "current":  15.6,
+                                                   "current":  15.3,
                                                    "prevDay":  16.1,
                                                    "prevWeek":  18
                                                },
                                                {
                                                    "range":  "4.50 - 4.75",
-                                                   "current":  40.1,
+                                                   "current":  38.3,
                                                    "prevDay":  40.5,
                                                    "prevWeek":  39
                                                },
                                                {
                                                    "range":  "4.75 - 5.00",
-                                                   "current":  34.2,
+                                                   "current":  34.6,
                                                    "prevDay":  33.3,
                                                    "prevWeek":  31.9
                                                },
                                                {
                                                    "range":  "5.00 - 5.25",
-                                                   "current":  8.4,
+                                                   "current":  10.1,
                                                    "prevDay":  8.2,
                                                    "prevWeek":  8.6
                                                }
