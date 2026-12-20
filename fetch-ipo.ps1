@@ -185,6 +185,16 @@ $nowT = Get-Date
 $todayD = $nowT.Date
 $dowI = [int]$todayD.DayOfWeek                                   # Sun=0 .. Sat=6
 $friClosed = ($dowI -eq 5 -and $nowT.TimeOfDay -ge [TimeSpan]'15:30')
+# Same for Thursday (or earlier) when the rest of the week is KR holidays:
+# deal-flow then runs on that day (e.g. Thu 12/24 before Christmas).
+if (-not $friClosed -and $dowI -ge 1 -and $dowI -le 4 -and $nowT.TimeOfDay -ge [TimeSpan]'15:30') {
+    try {
+        . (Join-Path $root 'kr-calendar.ps1')
+        $restOpen = $false
+        for ($k = 1; $dowI + $k -le 5; $k++) { if (Test-KrWorkday $todayD.AddDays($k)) { $restOpen = $true; break } }
+        if (-not $restOpen -and (Test-KrWorkday $todayD)) { $friClosed = $true }
+    } catch { }
+}
 if ($dowI -eq 0 -or $dowI -eq 6 -or $friClosed) { $weekStart = $todayD.AddDays((8 - $dowI) % 7) }
 else                             { $weekStart = $todayD.AddDays(-($dowI - 1)) }
 $anchorBefore = $weekStart.ToString('yyyyMMdd')
