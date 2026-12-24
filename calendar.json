@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-24T22:00:32Z",
-    "updatedKr":  "2026-12-25 07:00:32",
+    "updated":  "2026-12-24T23:37:10Z",
+    "updatedKr":  "2026-12-25 08:37:10",
     "countries":  [
                       "5",
                       "35",
@@ -136,6 +136,22 @@
                        "pinned":  true
                    },
                    {
+                       "id":  "te-us-ijc-1219",
+                       "datetime":  "2026/12/23 22:30:00",
+                       "date":  "12/23",
+                       "time":  "22:30",
+                       "flagKey":  "United_States",
+                       "currency":  "USD",
+                       "importance":  3,
+                       "indicator":  "Initial Jobless Claims",
+                       "period":  "Dec/19",
+                       "actual":  "181K",
+                       "forecast":  "190K",
+                       "previous":  "181K",
+                       "type":  "review",
+                       "pinned":  true
+                   },
+                   {
                        "id":  "562823",
                        "datetime":  "2026/12/24 00:00:00",
                        "date":  "12/24",
@@ -149,22 +165,6 @@
                        "forecast":  "655K",
                        "previous":  "701K",
                        "type":  "review"
-                   },
-                   {
-                       "id":  "te-us-ijc-1219",
-                       "datetime":  "2026/12/24 22:30:00",
-                       "date":  "12/24",
-                       "time":  "22:30",
-                       "flagKey":  "United_States",
-                       "currency":  "USD",
-                       "importance":  3,
-                       "indicator":  "Initial Jobless Claims",
-                       "period":  "Dec/19",
-                       "actual":  "",
-                       "forecast":  "190K",
-                       "previous":  "181K",
-                       "type":  "review",
-                       "pinned":  true
                    }
                ]
 }

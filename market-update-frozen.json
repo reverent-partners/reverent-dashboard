@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-23T22:00:41Z",
-    "updatedKr":  "2026-12-24 07:00:41",
+    "updated":  "2026-12-24T23:37:09Z",
+    "updatedKr":  "2026-12-25 08:37:09",
     "frozenDow":  "Tuesday",
     "reviewRange":  "2026-12-21~2026-12-25",
     "previewRange":  "2026-12-28~2027-01-01",
@@ -131,6 +131,22 @@
                          "pinned":  true
                      },
                      {
+                         "id":  "te-us-ijc-1219",
+                         "datetime":  "2026/12/23 22:30:00",
+                         "date":  "12/23",
+                         "time":  "22:30",
+                         "flagKey":  "United_States",
+                         "currency":  "USD",
+                         "importance":  3,
+                         "indicator":  "Initial Jobless Claims",
+                         "period":  "Dec/19",
+                         "actual":  "181K",
+                         "forecast":  "190K",
+                         "previous":  "181K",
+                         "type":  "review",
+                         "pinned":  true
+                     },
+                     {
                          "id":  "562823",
                          "datetime":  "2026/12/24 00:00:00",
                          "date":  "12/24",
@@ -146,22 +162,6 @@
                          "type":  "review"
                      },
                      {
-                         "id":  "te-us-ijc-1219",
-                         "datetime":  "2026/12/24 22:30:00",
-                         "date":  "12/24",
-                         "time":  "22:30",
-                         "flagKey":  "United_States",
-                         "currency":  "USD",
-                         "importance":  3,
-                         "indicator":  "Initial Jobless Claims",
-                         "period":  "Dec/19",
-                         "actual":  "",
-                         "forecast":  "190K",
-                         "previous":  "181K",
-                         "type":  "review",
-                         "pinned":  true
-                     },
-                     {
                          "id":  "te-jp-tkccpi-2612",
                          "datetime":  "2026/12/25 08:30:00",
                          "date":  "12/25",
@@ -171,7 +171,7 @@
                          "importance":  3,
                          "indicator":  "Tokyo Core CPI (YoY)",
                          "period":  "Dec",
-                         "actual":  "",
+                         "actual":  "3.1%",
                          "forecast":  "3.2%",
                          "previous":  "2.9%",
                          "type":  "review",
@@ -187,7 +187,7 @@
                          "importance":  3,
                          "indicator":  "Tokyo CPI (YoY)",
                          "period":  "Dec",
-                         "actual":  "",
+                         "actual":  "3.1%",
                          "forecast":  "3.0%",
                          "previous":  "2.8%",
                          "type":  "review",
@@ -319,7 +319,7 @@
                          "period":  "Dec/26",
                          "actual":  "",
                          "forecast":  "190K",
-                         "previous":  "",
+                         "previous":  "181K",
                          "type":  "preview",
                          "pinned":  true
                      },

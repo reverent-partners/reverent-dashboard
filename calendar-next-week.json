@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-24T22:00:32Z",
-    "updatedKr":  "2026-12-25 07:00:32",
+    "updated":  "2026-12-24T23:37:10Z",
+    "updatedKr":  "2026-12-25 08:37:10",
     "countries":  [
                       "5",
                       "35",
@@ -102,7 +102,7 @@
                        "period":  "Dec/26",
                        "actual":  "",
                        "forecast":  "190K",
-                       "previous":  "",
+                       "previous":  "181K",
                        "type":  "preview",
                        "pinned":  true
                    },
