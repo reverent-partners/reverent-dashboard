@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-18T07:30:47Z",
-    "updatedKr":  "2026-12-18 16:30:47",
+    "updated":  "2026-12-24T07:12:54Z",
+    "updatedKr":  "2026-12-24 16:12:54",
     "source":  "38.co.kr new-listings (o=nw) + Naver Finance (market cap)",
     "companies":  [
                       {
@@ -10,13 +10,13 @@
                           "code":  "0158J0",
                           "detailNo":  2341,
                           "ipoPrice":  8000,
-                          "curPrice":  null,
-                          "openPrice":  null,
-                          "todayChg":  null,
-                          "curVsIpo":  null,
-                          "openVsIpo":  null,
-                          "mcap":  null,
-                          "mcapDate":  null
+                          "curPrice":  23400,
+                          "openPrice":  25300,
+                          "todayChg":  0,
+                          "curVsIpo":  1.925,
+                          "openVsIpo":  2.1625,
+                          "mcap":  3273,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "엠디에스코리아",
@@ -25,13 +25,13 @@
                           "code":  "0159M0",
                           "detailNo":  2362,
                           "ipoPrice":  11500,
-                          "curPrice":  null,
-                          "openPrice":  null,
-                          "todayChg":  null,
-                          "curVsIpo":  null,
-                          "openVsIpo":  null,
-                          "mcap":  null,
-                          "mcapDate":  null
+                          "curPrice":  11830,
+                          "openPrice":  23500,
+                          "todayChg":  -0.1891,
+                          "curVsIpo":  0.0287,
+                          "openVsIpo":  1.0434999999999999,
+                          "mcap":  837,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "데스틴파워",
@@ -40,13 +40,13 @@
                           "code":  "273940",
                           "detailNo":  2356,
                           "ipoPrice":  6000,
-                          "curPrice":  null,
-                          "openPrice":  null,
-                          "todayChg":  null,
-                          "curVsIpo":  null,
-                          "openVsIpo":  null,
-                          "mcap":  null,
-                          "mcapDate":  null
+                          "curPrice":  8720,
+                          "openPrice":  17310,
+                          "todayChg":  -0.0034999999999999996,
+                          "curVsIpo":  0.4533,
+                          "openVsIpo":  1.885,
+                          "mcap":  1253,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "인터엑스",
@@ -55,13 +55,13 @@
                           "code":  "480200",
                           "detailNo":  2353,
                           "ipoPrice":  8000,
-                          "curPrice":  null,
-                          "openPrice":  null,
-                          "todayChg":  null,
-                          "curVsIpo":  null,
-                          "openVsIpo":  null,
-                          "mcap":  null,
-                          "mcapDate":  null
+                          "curPrice":  10720,
+                          "openPrice":  17700,
+                          "todayChg":  -0.0824,
+                          "curVsIpo":  0.34,
+                          "openVsIpo":  1.2125,
+                          "mcap":  1491,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "다비오",
@@ -70,13 +70,13 @@
                           "code":  "0012G0",
                           "detailNo":  2358,
                           "ipoPrice":  10000,
-                          "curPrice":  27400,
+                          "curPrice":  13550,
                           "openPrice":  15130,
-                          "todayChg":  0,
-                          "curVsIpo":  1.74,
+                          "todayChg":  -0.2408,
+                          "curVsIpo":  0.355,
                           "openVsIpo":  0.513,
-                          "mcap":  2310,
-                          "mcapDate":  "2026-12-18"
+                          "mcap":  1127,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "엔키화이트햇",
@@ -85,13 +85,13 @@
                           "code":  "0091L0",
                           "detailNo":  2343,
                           "ipoPrice":  16500,
-                          "curPrice":  79500,
+                          "curPrice":  100300,
                           "openPrice":  40150,
-                          "todayChg":  0,
-                          "curVsIpo":  3.8182,
+                          "todayChg":  0.0434,
+                          "curVsIpo":  5.0788,
                           "openVsIpo":  1.4333,
-                          "mcap":  8447,
-                          "mcapDate":  "2026-12-18"
+                          "mcap":  10620,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "유캐스트",
@@ -100,13 +100,13 @@
                           "code":  "0175C0",
                           "detailNo":  2352,
                           "ipoPrice":  19000,
-                          "curPrice":  9270,
+                          "curPrice":  7390,
                           "openPrice":  14050,
-                          "todayChg":  -0.0043,
-                          "curVsIpo":  -0.5121,
+                          "todayChg":  -0.1232,
+                          "curVsIpo":  -0.6111,
                           "openVsIpo":  -0.2605,
-                          "mcap":  544,
-                          "mcapDate":  "2026-12-18"
+                          "mcap":  433,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "엠비디",
@@ -115,13 +115,13 @@
                           "code":  "498150",
                           "detailNo":  2321,
                           "ipoPrice":  7000,
-                          "curPrice":  4745,
+                          "curPrice":  7070,
                           "openPrice":  5930,
-                          "todayChg":  0.3,
-                          "curVsIpo":  -0.3221,
+                          "todayChg":  0.0794,
+                          "curVsIpo":  0.01,
                           "openVsIpo":  -0.15289999999999998,
-                          "mcap":  681,
-                          "mcapDate":  "2026-12-18"
+                          "mcap":  1014,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "하나에어로다이내믹스",
@@ -130,13 +130,13 @@
                           "code":  "271160",
                           "detailNo":  2334,
                           "ipoPrice":  5700,
-                          "curPrice":  7110,
+                          "curPrice":  7600,
                           "openPrice":  10130,
-                          "todayChg":  -0.0443,
-                          "curVsIpo":  0.2474,
+                          "todayChg":  -0.06480000000000001,
+                          "curVsIpo":  0.3333,
                           "openVsIpo":  0.7772,
-                          "mcap":  1262,
-                          "mcapDate":  "2026-12-18"
+                          "mcap":  1347,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "에이엘로봇",
@@ -145,13 +145,13 @@
                           "code":  "471800",
                           "detailNo":  2331,
                           "ipoPrice":  17600,
-                          "curPrice":  25000,
+                          "curPrice":  25300,
                           "openPrice":  15100,
-                          "todayChg":  0.1338,
-                          "curVsIpo":  0.4205,
+                          "todayChg":  0.0202,
+                          "curVsIpo":  0.4375,
                           "openVsIpo":  -0.142,
-                          "mcap":  3019,
-                          "mcapDate":  "2026-12-18"
+                          "mcap":  3056,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "옵토닉스",
@@ -160,13 +160,13 @@
                           "code":  "493260",
                           "detailNo":  2338,
                           "ipoPrice":  12000,
-                          "curPrice":  7930,
+                          "curPrice":  6970,
                           "openPrice":  31000,
-                          "todayChg":  -0.029300000000000003,
-                          "curVsIpo":  -0.3392,
+                          "todayChg":  -0.0348,
+                          "curVsIpo":  -0.4192,
                           "openVsIpo":  1.5833000000000002,
-                          "mcap":  759,
-                          "mcapDate":  "2026-12-18"
+                          "mcap":  667,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "영광와이케이엠씨",
@@ -175,13 +175,13 @@
                           "code":  "345290",
                           "detailNo":  2342,
                           "ipoPrice":  11000,
-                          "curPrice":  9800,
+                          "curPrice":  8330,
                           "openPrice":  16170,
-                          "todayChg":  0.022000000000000002,
-                          "curVsIpo":  -0.1091,
+                          "todayChg":  -0.014199999999999999,
+                          "curVsIpo":  -0.2427,
                           "openVsIpo":  0.47,
-                          "mcap":  1418,
-                          "mcapDate":  "2026-12-18"
+                          "mcap":  1206,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "넥스아이",
@@ -190,13 +190,13 @@
                           "code":  "493410",
                           "detailNo":  2336,
                           "ipoPrice":  8000,
-                          "curPrice":  5510,
+                          "curPrice":  5430,
                           "openPrice":  7620,
-                          "todayChg":  0.1674,
-                          "curVsIpo":  -0.3113,
+                          "todayChg":  -0.0604,
+                          "curVsIpo":  -0.3212,
                           "openVsIpo":  -0.0475,
-                          "mcap":  2526,
-                          "mcapDate":  "2026-12-18"
+                          "mcap":  2494,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "바로팜",
@@ -205,13 +205,13 @@
                           "code":  "0153R0",
                           "detailNo":  2325,
                           "ipoPrice":  16400,
-                          "curPrice":  6740,
+                          "curPrice":  5910,
                           "openPrice":  16000,
                           "todayChg":  0,
-                          "curVsIpo":  -0.589,
+                          "curVsIpo":  -0.6396,
                           "openVsIpo":  -0.024399999999999998,
-                          "mcap":  809,
-                          "mcapDate":  "2026-12-18"
+                          "mcap":  710,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "동원파츠",
@@ -220,13 +220,13 @@
                           "code":  "0162D0",
                           "detailNo":  2339,
                           "ipoPrice":  26500,
-                          "curPrice":  24600,
+                          "curPrice":  21300,
                           "openPrice":  51100,
-                          "todayChg":  -0.006,
-                          "curVsIpo":  -0.0717,
+                          "todayChg":  -0.0297,
+                          "curVsIpo":  -0.1962,
                           "openVsIpo":  0.9283,
-                          "mcap":  2281,
-                          "mcapDate":  "2026-12-18"
+                          "mcap":  1975,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "이에스티",
@@ -235,13 +235,13 @@
                           "code":  "495910",
                           "detailNo":  2332,
                           "ipoPrice":  12400,
-                          "curPrice":  4200,
+                          "curPrice":  3600,
                           "openPrice":  15890,
-                          "todayChg":  0.022000000000000002,
-                          "curVsIpo":  -0.6613,
+                          "todayChg":  -0.0124,
+                          "curVsIpo":  -0.7097,
                           "openVsIpo":  0.2815,
-                          "mcap":  599,
-                          "mcapDate":  "2026-12-18"
+                          "mcap":  514,
+                          "mcapDate":  "2026-12-24"
                       },
                       {
                           "name":  "래블업",
@@ -250,13 +250,13 @@
                           "code":  "0147B0",
                           "detailNo":  2335,
                           "ipoPrice":  19000,
-                          "curPrice":  17900,
+                          "curPrice":  17600,
                           "openPrice":  19000,
-                          "todayChg":  0.0028000000000000004,
-                          "curVsIpo":  -0.0579,
+                          "todayChg":  0.0583,
+                          "curVsIpo":  -0.0737,
                           "openVsIpo":  0,
-                          "mcap":  2607,
-                          "mcapDate":  "2026-12-18"
+                          "mcap":  2564,
+                          "mcapDate":  "2026-12-24"
                       }
                   ]
 }
