@@ -1,0 +1,31 @@
+{
+    "company":  "Chinhung",
+    "corp_code":  "00150828",
+    "fiscal_period":  "LTM 3Q26 (FY2025 + 3Q(9M cum)2026 - 3Q(9M cum)2025)",
+    "unit":  "100M KRW",
+    "fetched_at":  "2026-12-25 18:45:56",
+    "pnl":  {
+                "revenue":  8028,
+                "operating_income":  -104,
+                "depreciation":  null,
+                "ebitda":  null,
+                "net_income":  -20
+            },
+    "equity_total":  2656,
+    "debt":  {
+                 "st_borrowings":  null,
+                 "current_lt_borrowings":  7,
+                 "current_lease":  23,
+                 "lt_borrowings":  127,
+                 "nc_lease":  13
+             },
+    "cash":  {
+                 "cash_and_equivalents":  638,
+                 "st_financial_invest":  null
+             },
+    "derived":  {
+                    "total_debt":  170,
+                    "total_cash":  638,
+                    "net_debt":  -468
+                }
+}

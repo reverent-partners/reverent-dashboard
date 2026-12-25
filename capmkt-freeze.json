@@ -1,5 +1,5 @@
 {
-    "capturedAt":  "2026-12-25 08:37:52",
+    "capturedAt":  "2026-12-25 18:46:56",
     "capturedDow":  "Friday",
     "cds":  [
                 {
@@ -9,7 +9,7 @@
                     "mom":  -3.7,
                     "ytd":  5,
                     "type":  "bp_abs",
-                    "asOf":  "2026-12-24",
+                    "asOf":  "2026-12-25",
                     "ok":  true,
                     "source":  "wgb"
                 },
@@ -17,10 +17,10 @@
                     "key":  "CDS_CN",
                     "current":  33.32,
                     "wow":  -1.8,
-                    "mom":  -1,
+                    "mom":  -0.8,
                     "ytd":  -10.2,
                     "type":  "bp_abs",
-                    "asOf":  "2026-12-24",
+                    "asOf":  "2026-12-25",
                     "ok":  true,
                     "source":  "wgb"
                 }
