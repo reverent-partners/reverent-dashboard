@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-24T07:12:54Z",
-    "updatedKr":  "2026-12-24 16:12:54",
+    "updated":  "2026-12-25T09:47:28Z",
+    "updatedKr":  "2026-12-25 18:47:28",
     "source":  "38.co.kr new-listings (o=nw) + Naver Finance (market cap)",
     "companies":  [
                       {
@@ -10,12 +10,12 @@
                           "code":  "0158J0",
                           "detailNo":  2341,
                           "ipoPrice":  8000,
-                          "curPrice":  23400,
+                          "curPrice":  24250,
                           "openPrice":  25300,
                           "todayChg":  0,
-                          "curVsIpo":  1.925,
+                          "curVsIpo":  2.0312,
                           "openVsIpo":  2.1625,
-                          "mcap":  3273,
+                          "mcap":  3370,
                           "mcapDate":  "2026-12-24"
                       },
                       {
@@ -30,7 +30,7 @@
                           "todayChg":  -0.1891,
                           "curVsIpo":  0.0287,
                           "openVsIpo":  1.0434999999999999,
-                          "mcap":  837,
+                          "mcap":  839,
                           "mcapDate":  "2026-12-24"
                       },
                       {
@@ -40,12 +40,12 @@
                           "code":  "273940",
                           "detailNo":  2356,
                           "ipoPrice":  6000,
-                          "curPrice":  8720,
+                          "curPrice":  8660,
                           "openPrice":  17310,
                           "todayChg":  -0.0034999999999999996,
-                          "curVsIpo":  0.4533,
+                          "curVsIpo":  0.4433,
                           "openVsIpo":  1.885,
-                          "mcap":  1253,
+                          "mcap":  1245,
                           "mcapDate":  "2026-12-24"
                       },
                       {
@@ -55,12 +55,12 @@
                           "code":  "480200",
                           "detailNo":  2353,
                           "ipoPrice":  8000,
-                          "curPrice":  10720,
+                          "curPrice":  10800,
                           "openPrice":  17700,
                           "todayChg":  -0.0824,
-                          "curVsIpo":  0.34,
+                          "curVsIpo":  0.35,
                           "openVsIpo":  1.2125,
-                          "mcap":  1491,
+                          "mcap":  1508,
                           "mcapDate":  "2026-12-24"
                       },
                       {
@@ -70,12 +70,12 @@
                           "code":  "0012G0",
                           "detailNo":  2358,
                           "ipoPrice":  10000,
-                          "curPrice":  13550,
+                          "curPrice":  13750,
                           "openPrice":  15130,
                           "todayChg":  -0.2408,
-                          "curVsIpo":  0.355,
+                          "curVsIpo":  0.375,
                           "openVsIpo":  0.513,
-                          "mcap":  1127,
+                          "mcap":  1155,
                           "mcapDate":  "2026-12-24"
                       },
                       {
@@ -85,12 +85,12 @@
                           "code":  "0091L0",
                           "detailNo":  2343,
                           "ipoPrice":  16500,
-                          "curPrice":  100300,
+                          "curPrice":  99600,
                           "openPrice":  40150,
                           "todayChg":  0.0434,
-                          "curVsIpo":  5.0788,
+                          "curVsIpo":  5.0364,
                           "openVsIpo":  1.4333,
-                          "mcap":  10620,
+                          "mcap":  10556,
                           "mcapDate":  "2026-12-24"
                       },
                       {
@@ -100,12 +100,12 @@
                           "code":  "0175C0",
                           "detailNo":  2352,
                           "ipoPrice":  19000,
-                          "curPrice":  7390,
+                          "curPrice":  7270,
                           "openPrice":  14050,
                           "todayChg":  -0.1232,
-                          "curVsIpo":  -0.6111,
+                          "curVsIpo":  -0.6174,
                           "openVsIpo":  -0.2605,
-                          "mcap":  433,
+                          "mcap":  426,
                           "mcapDate":  "2026-12-24"
                       },
                       {
@@ -130,12 +130,12 @@
                           "code":  "271160",
                           "detailNo":  2334,
                           "ipoPrice":  5700,
-                          "curPrice":  7600,
+                          "curPrice":  7520,
                           "openPrice":  10130,
                           "todayChg":  -0.06480000000000001,
-                          "curVsIpo":  0.3333,
+                          "curVsIpo":  0.3193,
                           "openVsIpo":  0.7772,
-                          "mcap":  1347,
+                          "mcap":  1333,
                           "mcapDate":  "2026-12-24"
                       },
                       {
@@ -160,12 +160,12 @@
                           "code":  "493260",
                           "detailNo":  2338,
                           "ipoPrice":  12000,
-                          "curPrice":  6970,
+                          "curPrice":  6880,
                           "openPrice":  31000,
                           "todayChg":  -0.0348,
-                          "curVsIpo":  -0.4192,
+                          "curVsIpo":  -0.4267,
                           "openVsIpo":  1.5833000000000002,
-                          "mcap":  667,
+                          "mcap":  658,
                           "mcapDate":  "2026-12-24"
                       },
                       {
@@ -175,12 +175,12 @@
                           "code":  "345290",
                           "detailNo":  2342,
                           "ipoPrice":  11000,
-                          "curPrice":  8330,
+                          "curPrice":  8250,
                           "openPrice":  16170,
                           "todayChg":  -0.014199999999999999,
-                          "curVsIpo":  -0.2427,
+                          "curVsIpo":  -0.25,
                           "openVsIpo":  0.47,
-                          "mcap":  1206,
+                          "mcap":  1195,
                           "mcapDate":  "2026-12-24"
                       },
                       {
@@ -190,12 +190,12 @@
                           "code":  "493410",
                           "detailNo":  2336,
                           "ipoPrice":  8000,
-                          "curPrice":  5430,
+                          "curPrice":  5520,
                           "openPrice":  7620,
                           "todayChg":  -0.0604,
-                          "curVsIpo":  -0.3212,
+                          "curVsIpo":  -0.31,
                           "openVsIpo":  -0.0475,
-                          "mcap":  2494,
+                          "mcap":  2531,
                           "mcapDate":  "2026-12-24"
                       },
                       {
@@ -205,12 +205,12 @@
                           "code":  "0153R0",
                           "detailNo":  2325,
                           "ipoPrice":  16400,
-                          "curPrice":  5910,
+                          "curPrice":  5890,
                           "openPrice":  16000,
                           "todayChg":  0,
-                          "curVsIpo":  -0.6396,
+                          "curVsIpo":  -0.6409,
                           "openVsIpo":  -0.024399999999999998,
-                          "mcap":  710,
+                          "mcap":  707,
                           "mcapDate":  "2026-12-24"
                       },
                       {
@@ -220,12 +220,12 @@
                           "code":  "0162D0",
                           "detailNo":  2339,
                           "ipoPrice":  26500,
-                          "curPrice":  21300,
+                          "curPrice":  21200,
                           "openPrice":  51100,
                           "todayChg":  -0.0297,
-                          "curVsIpo":  -0.1962,
+                          "curVsIpo":  -0.2,
                           "openVsIpo":  0.9283,
-                          "mcap":  1975,
+                          "mcap":  1965,
                           "mcapDate":  "2026-12-24"
                       },
                       {
@@ -235,12 +235,12 @@
                           "code":  "495910",
                           "detailNo":  2332,
                           "ipoPrice":  12400,
-                          "curPrice":  3600,
+                          "curPrice":  3570,
                           "openPrice":  15890,
                           "todayChg":  -0.0124,
-                          "curVsIpo":  -0.7097,
+                          "curVsIpo":  -0.7121,
                           "openVsIpo":  0.2815,
-                          "mcap":  514,
+                          "mcap":  509,
                           "mcapDate":  "2026-12-24"
                       },
                       {
