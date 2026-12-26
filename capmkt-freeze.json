@@ -1,6 +1,6 @@
 {
-    "capturedAt":  "2026-12-25 18:46:56",
-    "capturedDow":  "Friday",
+    "capturedAt":  "2026-12-26 16:07:27",
+    "capturedDow":  "Saturday",
     "cds":  [
                 {
                     "key":  "CDS_US",
@@ -16,11 +16,11 @@
                 {
                     "key":  "CDS_CN",
                     "current":  33.32,
-                    "wow":  -1.8,
-                    "mom":  -0.8,
+                    "wow":  -1.1,
+                    "mom":  -1,
                     "ytd":  -10.2,
                     "type":  "bp_abs",
-                    "asOf":  "2026-12-25",
+                    "asOf":  "2026-12-26",
                     "ok":  true,
                     "source":  "wgb"
                 }
