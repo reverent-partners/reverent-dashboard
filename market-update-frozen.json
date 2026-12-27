@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-24T23:37:09Z",
-    "updatedKr":  "2026-12-25 08:37:09",
+    "updated":  "2026-12-27T07:19:25Z",
+    "updatedKr":  "2026-12-27 16:19:25",
     "frozenDow":  "Tuesday",
     "reviewRange":  "2026-12-21~2026-12-25",
     "previewRange":  "2026-12-28~2027-01-01",
@@ -222,7 +222,7 @@
                          "indicator":  "Retail Sales (YoY)",
                          "period":  "Nov",
                          "actual":  "",
-                         "forecast":  "3.9%",
+                         "forecast":  "2.7%",
                          "previous":  "3.6%",
                          "type":  "preview",
                          "pinned":  true
