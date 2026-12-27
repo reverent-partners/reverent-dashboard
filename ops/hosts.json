@@ -3,5 +3,11 @@
   "roles": {
     "primary": "DESKTOP-GFMNI52",
     "us-close": ""
+  },
+  "today": {
+    "date": "2026-12-28",
+    "roles": { "primary": "DESKTOP-GFMNI52" },
+    "by": "DESKTOP-GFMNI52",
+    "at": "2026-12-28T05:41:24+09:00"
   }
 }
