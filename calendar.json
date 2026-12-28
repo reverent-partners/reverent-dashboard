@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-27T07:21:05Z",
-    "updatedKr":  "2026-12-27 16:21:05",
+    "updated":  "2026-12-28T22:00:36Z",
+    "updatedKr":  "2026-12-29 07:00:36",
     "countries":  [
                       "5",
                       "35",
@@ -38,7 +38,7 @@
                        "period":  "Dec",
                        "actual":  "92.2",
                        "forecast":  "101.6",
-                       "previous":  "103.3",
+                       "previous":  "102.4",
                        "type":  "review"
                    },
                    {
@@ -85,7 +85,7 @@
                        "period":  "Nov",
                        "actual":  "-1.6%",
                        "forecast":  "-0.7%",
-                       "previous":  "0.2%",
+                       "previous":  "0.1%",
                        "type":  "review"
                    },
                    {
@@ -100,7 +100,7 @@
                        "period":  "Q3",
                        "actual":  "4.3%",
                        "forecast":  "4.3%",
-                       "previous":  "4.3%",
+                       "previous":  "2.2%",
                        "type":  "review"
                    },
                    {
@@ -131,7 +131,7 @@
                        "period":  "Nov",
                        "actual":  "3.8%",
                        "forecast":  "3.7%",
-                       "previous":  "3.8%",
+                       "previous":  "3.9%",
                        "type":  "review",
                        "pinned":  true
                    },
@@ -163,7 +163,7 @@
                        "period":  "Nov",
                        "actual":  "562K",
                        "forecast":  "655K",
-                       "previous":  "701K",
+                       "previous":  "632K",
                        "type":  "review"
                    }
                ]
