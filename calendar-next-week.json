@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-29T22:00:41Z",
-    "updatedKr":  "2026-12-30 07:00:41",
+    "updated":  "2026-12-29T23:13:46Z",
+    "updatedKr":  "2026-12-30 08:13:46",
     "countries":  [
                       "5",
                       "35",
@@ -20,10 +20,10 @@
                        "importance":  2,
                        "indicator":  "S\u0026P/Case-Shiller Home Price (YoY)",
                        "period":  "Oct",
-                       "actual":  "",
+                       "actual":  "2.4%",
                        "forecast":  "2.4%",
                        "previous":  "2.6%",
-                       "type":  "preview",
+                       "type":  "review",
                        "pinned":  true
                    },
                    {
@@ -36,10 +36,10 @@
                        "importance":  2,
                        "indicator":  "Industrial Production (YoY)",
                        "period":  "Nov",
-                       "actual":  "",
+                       "actual":  "8.6%",
                        "forecast":  "8.7%",
                        "previous":  "16.1%",
-                       "type":  "preview",
+                       "type":  "review",
                        "pinned":  true
                    },
                    {
@@ -117,7 +117,7 @@
                        "indicator":  "Exports (YoY)",
                        "period":  "Dec",
                        "actual":  "",
-                       "forecast":  "",
+                       "forecast":  "87.9%",
                        "previous":  "100.2%",
                        "type":  "preview",
                        "pinned":  true
@@ -133,7 +133,7 @@
                        "indicator":  "Trade Balance",
                        "period":  "Dec",
                        "actual":  "",
-                       "forecast":  "",
+                       "forecast":  "$53.05B",
                        "previous":  "$48.61B",
                        "type":  "preview",
                        "pinned":  true
