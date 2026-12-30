@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-30T22:01:01Z",
-    "updatedKr":  "2026-12-31 07:01:01",
+    "updated":  "2026-12-30T23:12:40Z",
+    "updatedKr":  "2026-12-31 08:12:40",
     "countries":  [
                       "5",
                       "35",
@@ -240,10 +240,10 @@
                        "importance":  3,
                        "indicator":  "CPI (YoY)",
                        "period":  "Dec",
-                       "actual":  "",
+                       "actual":  "2.9%",
                        "forecast":  "3.1%",
-                       "previous":  "2.7%",
-                       "type":  "preview",
+                       "previous":  "2.8%",
+                       "type":  "review",
                        "pinned":  true
                    },
                    {

@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-30T22:01:00Z",
-    "updatedKr":  "2026-12-31 07:01:00",
+    "updated":  "2026-12-30T23:12:39Z",
+    "updatedKr":  "2026-12-31 08:12:39",
     "countries":  [
                       "5",
                       "35",
@@ -52,10 +52,10 @@
                        "importance":  2,
                        "indicator":  "Chicago PMI",
                        "period":  "Dec",
-                       "actual":  "",
-                       "forecast":  "56.1",
+                       "actual":  "53.9",
+                       "forecast":  "56.2",
                        "previous":  "57.4",
-                       "type":  "preview",
+                       "type":  "review",
                        "pinned":  true
                    },
                    {
@@ -84,10 +84,10 @@
                        "importance":  3,
                        "indicator":  "CPI (YoY)",
                        "period":  "Dec",
-                       "actual":  "",
+                       "actual":  "2.9%",
                        "forecast":  "3.1%",
-                       "previous":  "2.7%",
-                       "type":  "preview",
+                       "previous":  "2.8%",
+                       "type":  "review",
                        "pinned":  true
                    },
                    {

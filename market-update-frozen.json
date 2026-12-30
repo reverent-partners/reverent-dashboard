@@ -237,10 +237,10 @@
                          "importance":  3,
                          "indicator":  "CPI (YoY)",
                          "period":  "Dec",
-                         "actual":  "",
+                         "actual":  "2.9%",
                          "forecast":  "3.1%",
-                         "previous":  "2.7%",
-                         "type":  "preview",
+                         "previous":  "2.8%",
+                         "type":  "review",
                          "pinned":  true
                      },
                      {
