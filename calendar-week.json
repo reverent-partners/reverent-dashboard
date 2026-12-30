@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-29T23:14:39Z",
-    "updatedKr":  "2026-12-30 08:14:39",
+    "updated":  "2026-12-30T22:01:01Z",
+    "updatedKr":  "2026-12-31 07:01:01",
     "countries":  [
                       "5",
                       "35",
@@ -208,10 +208,10 @@
                        "importance":  2,
                        "indicator":  "Chicago PMI",
                        "period":  "Dec",
-                       "actual":  "",
-                       "forecast":  "56.1",
+                       "actual":  "53.9",
+                       "forecast":  "56.2",
                        "previous":  "57.4",
-                       "type":  "preview",
+                       "type":  "review",
                        "pinned":  true
                    },
                    {

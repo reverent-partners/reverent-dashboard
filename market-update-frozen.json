@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-29T23:13:35Z",
-    "updatedKr":  "2026-12-30 08:13:35",
+    "updated":  "2026-12-30T22:01:01Z",
+    "updatedKr":  "2026-12-31 07:01:01",
     "frozenDow":  "Tuesday",
     "reviewRange":  "2026-12-21~2026-12-25",
     "previewRange":  "2026-12-28~2027-01-01",
@@ -205,10 +205,10 @@
                          "importance":  2,
                          "indicator":  "Chicago PMI",
                          "period":  "Dec",
-                         "actual":  "",
-                         "forecast":  "56.1",
+                         "actual":  "53.9",
+                         "forecast":  "56.2",
                          "previous":  "57.4",
-                         "type":  "preview",
+                         "type":  "review",
                          "pinned":  true
                      },
                      {
