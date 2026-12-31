@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-31T10:43:13Z",
-    "updatedKr":  "2026-12-31 19:43:13",
+    "updated":  "2026-12-31T11:12:10Z",
+    "updatedKr":  "2026-12-31 20:12:10",
     "index":  [
                   {
                       "key":  "KOSPI",
@@ -187,34 +187,34 @@
                {
                    "key":  "USDKRW",
                    "symbol":  "KRW=X",
-                   "current":  1330.77,
-                   "wow":  -0.41,
-                   "mom":  -0.05,
-                   "ytd":  -7.82,
+                   "current":  1329.48,
+                   "wow":  -0.51,
+                   "mom":  -0.15,
+                   "ytd":  -7.91,
                    "type":  "pct",
-                   "asOf":  "2026-12-31T19:43:12",
+                   "asOf":  "2026-12-31T20:12:07",
                    "ok":  true
                },
                {
                    "key":  "USDEUR",
                    "symbol":  "EURUSD=X",
-                   "current":  0.9433,
-                   "wow":  0.69,
-                   "mom":  3.13,
-                   "ytd":  10.84,
+                   "current":  0.944,
+                   "wow":  0.77,
+                   "mom":  3.21,
+                   "ytd":  10.93,
                    "type":  "pct",
-                   "asOf":  "2026-12-31T19:42:45",
+                   "asOf":  "2026-12-31T20:11:45",
                    "ok":  true
                },
                {
                    "key":  "USDJPY",
                    "symbol":  "JPY=X",
-                   "current":  162.528,
+                   "current":  162.526,
                    "wow":  0.44,
                    "mom":  1.86,
                    "ytd":  3.7,
                    "type":  "pct",
-                   "asOf":  "2026-12-31T19:43:17",
+                   "asOf":  "2026-12-31T20:12:12",
                    "ok":  true
                },
                {
@@ -225,18 +225,18 @@
                    "mom":  -0.17,
                    "ytd":  -4.91,
                    "type":  "pct",
-                   "asOf":  "2026-12-31T19:40:44",
+                   "asOf":  "2026-12-31T20:08:29",
                    "ok":  true
                },
                {
                    "key":  "DXY",
                    "symbol":  "DX-Y.NYB",
-                   "current":  107.015,
+                   "current":  107.012,
                    "wow":  0.9,
                    "mom":  2.51,
                    "ytd":  8.73,
                    "type":  "pct",
-                   "asOf":  "2026-12-31T19:33:17",
+                   "asOf":  "2026-12-31T20:02:13",
                    "ok":  true
                }
            ],
