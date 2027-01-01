@@ -1,6 +1,6 @@
 {
-    "updated":  "2027-01-01T04:53:08Z",
-    "updatedKr":  "2027-01-01 13:53:08",
+    "updated":  "2027-01-01T09:05:58Z",
+    "updatedKr":  "2027-01-01 18:05:58",
     "countries":  [
                       "5",
                       "35",
@@ -100,10 +100,10 @@
                        "importance":  3,
                        "indicator":  "Initial Jobless Claims",
                        "period":  "Dec/26",
-                       "actual":  "",
+                       "actual":  "188K",
                        "forecast":  "189K",
-                       "previous":  "181K",
-                       "type":  "preview",
+                       "previous":  "182K",
+                       "type":  "review",
                        "pinned":  true
                    },
                    {
@@ -116,10 +116,10 @@
                        "importance":  3,
                        "indicator":  "Exports (YoY)",
                        "period":  "Dec",
-                       "actual":  "",
+                       "actual":  "103.3%",
                        "forecast":  "87.9%",
                        "previous":  "100.2%",
-                       "type":  "preview",
+                       "type":  "review",
                        "pinned":  true
                    },
                    {
@@ -132,10 +132,10 @@
                        "importance":  2,
                        "indicator":  "Trade Balance",
                        "period":  "Dec",
-                       "actual":  "",
-                       "forecast":  "$53.05B",
+                       "actual":  "61.58B",
+                       "forecast":  "53.05B",
                        "previous":  "$48.61B",
-                       "type":  "preview",
+                       "type":  "review",
                        "pinned":  true
                    }
                ]

@@ -253,10 +253,10 @@
                          "importance":  3,
                          "indicator":  "Initial Jobless Claims",
                          "period":  "Dec/26",
-                         "actual":  "",
+                         "actual":  "188K",
                          "forecast":  "189K",
-                         "previous":  "181K",
-                         "type":  "preview",
+                         "previous":  "182K",
+                         "type":  "review",
                          "pinned":  true
                      },
                      {

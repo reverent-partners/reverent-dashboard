@@ -1,6 +1,6 @@
 {
-    "updated":  "2027-01-01T04:53:10Z",
-    "updatedKr":  "2027-01-01 13:53:10",
+    "updated":  "2027-01-01T09:05:59Z",
+    "updatedKr":  "2027-01-01 18:05:59",
     "countries":  [
                       "5",
                       "35",
@@ -256,10 +256,10 @@
                        "importance":  3,
                        "indicator":  "Initial Jobless Claims",
                        "period":  "Dec/26",
-                       "actual":  "",
+                       "actual":  "188K",
                        "forecast":  "189K",
-                       "previous":  "181K",
-                       "type":  "preview",
+                       "previous":  "182K",
+                       "type":  "review",
                        "pinned":  true
                    },
                    {
