@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-30T22:01:01Z",
-    "updatedKr":  "2026-12-31 07:01:01",
+    "updated":  "2027-01-01T04:53:10Z",
+    "updatedKr":  "2027-01-01 13:53:10",
     "frozenDow":  "Tuesday",
     "reviewRange":  "2026-12-21~2026-12-25",
     "previewRange":  "2026-12-28~2027-01-01",
@@ -269,10 +269,10 @@
                          "importance":  3,
                          "indicator":  "Exports (YoY)",
                          "period":  "Dec",
-                         "actual":  "",
+                         "actual":  "103.3%",
                          "forecast":  "87.9%",
                          "previous":  "100.2%",
-                         "type":  "preview",
+                         "type":  "review",
                          "pinned":  true
                      },
                      {
@@ -285,10 +285,10 @@
                          "importance":  2,
                          "indicator":  "Trade Balance",
                          "period":  "Dec",
-                         "actual":  "",
-                         "forecast":  "$53.05B",
+                         "actual":  "61.58B",
+                         "forecast":  "53.05B",
                          "previous":  "$48.61B",
-                         "type":  "preview",
+                         "type":  "review",
                          "pinned":  true
                      }
                  ]
